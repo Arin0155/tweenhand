@@ -1,0 +1,11 @@
+uniform shader image; uniform float2 size; uniform float time; uniform float cell; uniform float angle; uniform float drift;
+half4 main(float2 p) {
+  float a = radians(angle), c = cos(a), s = sin(a);
+  float2 q = float2(c * p.x + s * p.y, -s * p.x + c * p.y) + float2(time * drift, 0);
+  float2 at = (floor(q / cell) + 0.5) * cell;
+  float2 back = at - float2(time * drift, 0);
+  half4 tone = image.eval(float2(c * back.x - s * back.y, s * back.x + c * back.y));
+  float r = sqrt(clamp(tone.a, 0, 1)) * cell * 0.72;
+  float on = 1.0 - smoothstep(r - 0.8, r + 0.8, distance(q, at));
+  return tone.a > 0.002 ? half4(tone.rgb / tone.a, 1) * on : half4(0);
+}

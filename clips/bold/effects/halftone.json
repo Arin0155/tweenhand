@@ -1,0 +1,32 @@
+{
+  "name": "Halftone",
+  "description": "Turns soft tone into printed dots.",
+  "tags": [],
+  "params": [
+    {
+      "name": "cell",
+      "label": "Dot spacing (px)",
+      "type": "number",
+      "default": 24,
+      "min": 4,
+      "max": 200
+    },
+    {
+      "name": "angle",
+      "label": "Angle",
+      "type": "number",
+      "default": 22,
+      "min": -90,
+      "max": 90
+    },
+    {
+      "name": "drift",
+      "label": "Drift (px a second)",
+      "type": "number",
+      "default": 0,
+      "min": -500,
+      "max": 500
+    }
+  ],
+  "reach": 30
+}

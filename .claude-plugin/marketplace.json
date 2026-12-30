@@ -1,0 +1,8 @@
+{
+  "name": "tweenhand",
+  "description": "Motion graphics made by you and Claude together",
+  "owner": { "name": "Arindam Dasgupta" },
+  "plugins": [
+    { "name": "tweenhand", "source": "./", "description": "A Mac app for motion graphics that you edit by hand and Claude edits through tools" }
+  ]
+}

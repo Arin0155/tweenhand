@@ -1,0 +1,6805 @@
+{
+  "version": 1,
+  "name": "Relay, playful",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "fonts": {
+    "Rubik": "assets/Rubik-VariableFont_wght.ttf"
+  },
+  "brand": {
+    "colors": [],
+    "fonts": [],
+    "logo": null
+  },
+  "scenes": [
+    {
+      "id": "p1",
+      "name": "Meetings end",
+      "duration": 2.8,
+      "background": {
+        "kind": "solid",
+        "color": "#ffd23f"
+      },
+      "camera": {
+        "x": 0,
+        "y": 0,
+        "zoom": 1,
+        "rotation": 0,
+        "tiltX": 0,
+        "tiltY": 0
+      },
+      "layers": [
+        {
+          "id": "sun",
+          "name": "Big circle",
+          "parent": null,
+          "start": 0,
+          "end": 2.8,
+          "transform": {
+            "x": 560,
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -250,
+                  "ease": "linear"
+                },
+                {
+                  "t": 3,
+                  "v": -190,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "width": 900,
+          "height": 900,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffdb63"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "ground",
+          "name": "Ground",
+          "parent": null,
+          "start": 0,
+          "end": 2.8,
+          "transform": {
+            "x": 0,
+            "y": 378,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "width": 1920,
+          "height": 406,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffbd1c"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "t1",
+          "name": "meetings end.",
+          "parent": null,
+          "start": 0,
+          "end": 2.8,
+          "transform": {
+            "x": 0,
+            "y": -70,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "physicsDrop",
+              "at": 0,
+              "duration": 1.35,
+              "params": {
+                "gravity": 5200,
+                "floor": 0,
+                "height": 560,
+                "spread": 420,
+                "spin": 260,
+                "bounce": 0.3,
+                "settleShare": 0.34
+              }
+            },
+            {
+              "id": "out",
+              "move": "physicsDrop",
+              "at": 1.85,
+              "duration": 0.95,
+              "params": {
+                "direction": "out",
+                "gravity": 5200,
+                "floor": 0,
+                "spin": 900,
+                "bounce": 0.35,
+                "settle": false
+              }
+            }
+          ],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "text",
+          "text": "meetings\nend.",
+          "font": "Rubik",
+          "size": 300,
+          "weight": 850,
+          "tracking": -30,
+          "leading": 0.95,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#1f1a2e"
+          },
+          "stroke": null
+        },
+        {
+          "id": "ball1",
+          "name": "Ball",
+          "parent": null,
+          "start": 0,
+          "end": 2.8,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 1.35,
+                  "v": 330,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.85,
+                  "v": 330,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.33,
+                      0.66,
+                      0.66
+                    ]
+                  }
+                },
+                {
+                  "t": 2.05,
+                  "v": 520,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.33,
+                      0.66,
+                      0.66
+                    ]
+                  }
+                },
+                {
+                  "t": 2.35,
+                  "v": 770,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.45,
+                  "v": 820,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.55,
+                  "v": 850,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 1.35,
+                  "v": -760,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.85,
+                  "v": -380,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 2.05,
+                  "v": -500,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 2.35,
+                  "v": 116,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 2.45,
+                  "v": 78,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 2.55,
+                  "v": 116,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.8150000000000002,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.85,
+                  "v": 1.32,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 2.0100000000000002,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.315,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.35,
+                  "v": 1.32,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 2.5100000000000002,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.81,
+                  "v": 19.35483870967742,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "scaleY": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.8150000000000002,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.85,
+                  "v": 0.68,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 2.0100000000000002,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.315,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.35,
+                  "v": 0.68,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 2.5100000000000002,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.81,
+                  "v": 19.35483870967742,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "width": 124,
+          "height": 124,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#f04e2b"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "name": "Work doesn't",
+      "duration": 2,
+      "background": {
+        "kind": "solid",
+        "color": "#f04e2b"
+      },
+      "camera": {
+        "x": 0,
+        "y": 0,
+        "zoom": 1,
+        "rotation": 0,
+        "tiltX": 0,
+        "tiltY": 0
+      },
+      "layers": [
+        {
+          "id": "blob",
+          "name": "Big circle",
+          "parent": null,
+          "start": 0,
+          "end": 2,
+          "transform": {
+            "x": -620,
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 380,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2,
+                  "v": 320,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "width": 1000,
+          "height": 1000,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#dd4120"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "t2",
+          "name": "work doesn't.",
+          "parent": null,
+          "start": 0,
+          "end": 2,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "scalePunch",
+              "at": 0,
+              "duration": 0.62,
+              "params": {
+                "unit": "char",
+                "overlap": 0.72,
+                "from": 0
+              }
+            },
+            {
+              "id": "go",
+              "move": "wave",
+              "at": 0,
+              "duration": 2.6,
+              "params": {
+                "amplitude": 24,
+                "speed": 1.7,
+                "spread": 5,
+                "tilt": 7
+              }
+            }
+          ],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "text",
+          "text": "work\ndoesn't.",
+          "font": "Rubik",
+          "size": 340,
+          "weight": 850,
+          "tracking": -30,
+          "leading": 0.95,
+          "align": "left",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#fffaf0"
+          },
+          "stroke": null
+        },
+        {
+          "id": "ball2",
+          "name": "Ball",
+          "parent": null,
+          "start": 0,
+          "end": 2,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -1080,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.3,
+                  "v": -548,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.49,
+                  "v": -236.5,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.68,
+                  "v": 75,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.8700000000000001,
+                  "v": 187.5,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.06,
+                  "v": 300,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.25,
+                  "v": 464,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.44,
+                  "v": 628,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.56,
+                  "v": 650,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.68,
+                  "v": 665,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -620,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 0.3,
+                  "v": -268,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.49,
+                  "v": -525,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 0.68,
+                  "v": -335,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.8700000000000001,
+                  "v": -525,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.06,
+                  "v": 38,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.25,
+                  "v": -152,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.44,
+                  "v": 146,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.56,
+                  "v": 100,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.68,
+                  "v": 146,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.265,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.3,
+                  "v": 1.32,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.45999999999999996,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.645,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.68,
+                  "v": 1.32,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.8400000000000001,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.0250000000000001,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.06,
+                  "v": 1.32,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.22,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.405,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.44,
+                  "v": 1.32,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.5999999999999999,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.64,
+                  "v": 0.72,
+                  "ease": {
+                    "bezier": [
+                      0.5,
+                      0,
+                      0.75,
+                      0.4
+                    ]
+                  }
+                },
+                {
+                  "t": 1.98,
+                  "v": 21.428571428571427,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "scaleY": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.265,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.3,
+                  "v": 0.68,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.45999999999999996,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.645,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.68,
+                  "v": 0.68,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.8400000000000001,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.0250000000000001,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.06,
+                  "v": 0.68,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.22,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.405,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.44,
+                  "v": 0.68,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.5999999999999999,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.64,
+                  "v": 0.72,
+                  "ease": {
+                    "bezier": [
+                      0.5,
+                      0,
+                      0.75,
+                      0.4
+                    ]
+                  }
+                },
+                {
+                  "t": 1.98,
+                  "v": 21.428571428571427,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "width": 112,
+          "height": 112,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#3f5bff"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "name": "Talk into done",
+      "duration": 2.62,
+      "background": {
+        "kind": "solid",
+        "color": "#3f5bff"
+      },
+      "camera": {
+        "x": 0,
+        "y": 0,
+        "zoom": 1,
+        "rotation": 0,
+        "tiltX": 0,
+        "tiltY": 0
+      },
+      "layers": [
+        {
+          "id": "blob3",
+          "name": "Big circle",
+          "parent": null,
+          "start": 0,
+          "end": 2.62,
+          "transform": {
+            "x": 500,
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 300,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.6,
+                  "v": 240,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "width": 1100,
+          "height": 1100,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#4f69ff"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "bub",
+          "name": "Talk bubble",
+          "parent": null,
+          "start": 0,
+          "end": 1.35,
+          "transform": {
+            "x": 0,
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 70,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.3,
+                  "v": 70,
+                  "ease": {
+                    "bezier": [
+                      0.7,
+                      0,
+                      0.84,
+                      0
+                    ]
+                  }
+                },
+                {
+                  "t": 1.35,
+                  "v": 215,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": {
+              "keys": [
+                {
+                  "t": 0.12,
+                  "v": 0,
+                  "ease": {
+                    "spring": {
+                      "stiffness": 320,
+                      "damping": 14,
+                      "mass": 1
+                    }
+                  }
+                },
+                {
+                  "t": 0.62,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.3,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.35,
+                  "v": 1.3,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "scaleY": {
+              "keys": [
+                {
+                  "t": 0.12,
+                  "v": 0,
+                  "ease": {
+                    "spring": {
+                      "stiffness": 320,
+                      "damping": 14,
+                      "mass": 1
+                    }
+                  }
+                },
+                {
+                  "t": 0.62,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.3,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.35,
+                  "v": 0.16,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0.12,
+                  "v": -9,
+                  "ease": {
+                    "spring": {
+                      "stiffness": 120,
+                      "damping": 7,
+                      "mass": 1
+                    }
+                  }
+                },
+                {
+                  "t": 0.67,
+                  "v": 3,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.92,
+                  "v": -3,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.28,
+                  "v": 2,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "group"
+        },
+        {
+          "id": "tail",
+          "name": "Bubble tail",
+          "parent": "bub",
+          "start": 0,
+          "end": 2.62,
+          "transform": {
+            "x": -250,
+            "y": 235,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "path",
+          "path": "M0 0 L150 0 L20 150 Z",
+          "width": 150,
+          "height": 150,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#fffaf0"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "bubble",
+          "name": "Bubble",
+          "parent": "bub",
+          "start": 0,
+          "end": 2.62,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "width": 860,
+          "height": 400,
+          "radius": 130,
+          "fill": {
+            "kind": "solid",
+            "color": "#fffaf0"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "t4",
+          "name": "talk",
+          "parent": "bub",
+          "start": 0,
+          "end": 2.62,
+          "transform": {
+            "x": 0,
+            "y": 5,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "explode",
+              "at": 0.18,
+              "duration": 0.5,
+              "params": {
+                "distance": 260,
+                "spin": 120,
+                "overlap": 0.8
+              }
+            },
+            {
+              "id": "chat",
+              "move": "wave",
+              "at": 0.3,
+              "duration": 2,
+              "params": {
+                "amplitude": 22,
+                "speed": 2.6,
+                "spread": 3,
+                "tilt": 9
+              }
+            }
+          ],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "text",
+          "text": "talk",
+          "font": "Rubik",
+          "size": 300,
+          "weight": 850,
+          "tracking": -30,
+          "leading": 0.95,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#1f1a2e"
+          },
+          "stroke": null
+        },
+        {
+          "id": "mini0",
+          "name": "Small bubble 1",
+          "parent": null,
+          "start": 0.42,
+          "end": 2.2,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0.8800000000000001,
+                  "v": -690,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.58,
+                  "v": -1250,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0.8800000000000001,
+                  "v": -40,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.08,
+                  "v": -230,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.6800000000000002,
+                  "v": 860,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 0,
+                  "ease": {
+                    "spring": {
+                      "stiffness": 320,
+                      "damping": 14,
+                      "mass": 1
+                    }
+                  }
+                },
+                {
+                  "t": 0.45,
+                  "v": 1,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "scaleY": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 0,
+                  "ease": {
+                    "spring": {
+                      "stiffness": 320,
+                      "damping": 14,
+                      "mass": 1
+                    }
+                  }
+                },
+                {
+                  "t": 0.45,
+                  "v": 1,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0.8800000000000001,
+                  "v": 4,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.58,
+                  "v": -150,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "group"
+        },
+        {
+          "id": "mb0",
+          "name": "Bubble",
+          "parent": "mini0",
+          "start": 0,
+          "end": 2.62,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "width": 250,
+          "height": 150,
+          "radius": 75,
+          "fill": {
+            "kind": "solid",
+            "color": "#f04e2b"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "mdot00",
+          "name": "Dot 1",
+          "parent": "mini0",
+          "start": 0,
+          "end": 2.62,
+          "transform": {
+            "x": -56,
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.2,
+                  "v": 0,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.32,
+                  "v": -22,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 0.44,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.56,
+                  "v": 0,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.68,
+                  "v": -18,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 0.8,
+                  "v": 0,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "width": 30,
+          "height": 30,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#1f1a2e"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "mdot01",
+          "name": "Dot 2",
+          "parent": "mini0",
+          "start": 0,
+          "end": 2.62,
+          "transform": {
+            "x": 0,
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.32,
+                  "v": 0,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.44,
+                  "v": -22,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 0.56,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.68,
+                  "v": 0,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.8,
+                  "v": -18,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 0.92,
+                  "v": 0,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "width": 30,
+          "height": 30,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#1f1a2e"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "mdot02",
+          "name": "Dot 3",
+          "parent": "mini0",
+          "start": 0,
+          "end": 2.62,
+          "transform": {
+            "x": 56,
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.44,
+                  "v": 0,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.56,
+                  "v": -22,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 0.6799999999999999,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.8,
+                  "v": 0,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.92,
+                  "v": -18,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.04,
+                  "v": 0,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "width": 30,
+          "height": 30,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#1f1a2e"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "mini1",
+          "name": "Small bubble 2",
+          "parent": null,
+          "start": 0.56,
+          "end": 2.2,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0.74,
+                  "v": 690,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.44,
+                  "v": 1250,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0.74,
+                  "v": 40,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.94,
+                  "v": -150,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.54,
+                  "v": 940,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 0,
+                  "ease": {
+                    "spring": {
+                      "stiffness": 320,
+                      "damping": 14,
+                      "mass": 1
+                    }
+                  }
+                },
+                {
+                  "t": 0.45,
+                  "v": 1.1,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "scaleY": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 0,
+                  "ease": {
+                    "spring": {
+                      "stiffness": 320,
+                      "damping": 14,
+                      "mass": 1
+                    }
+                  }
+                },
+                {
+                  "t": 0.45,
+                  "v": 1.1,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0.74,
+                  "v": -4,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.44,
+                  "v": 150,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "group"
+        },
+        {
+          "id": "mb1",
+          "name": "Bubble",
+          "parent": "mini1",
+          "start": 0,
+          "end": 2.62,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "width": 250,
+          "height": 150,
+          "radius": 75,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffd23f"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "mdot10",
+          "name": "Dot 1",
+          "parent": "mini1",
+          "start": 0,
+          "end": 2.62,
+          "transform": {
+            "x": -56,
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.2,
+                  "v": 0,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.32,
+                  "v": -22,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 0.44,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.56,
+                  "v": 0,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.68,
+                  "v": -18,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 0.8,
+                  "v": 0,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "width": 30,
+          "height": 30,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#1f1a2e"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "mdot11",
+          "name": "Dot 2",
+          "parent": "mini1",
+          "start": 0,
+          "end": 2.62,
+          "transform": {
+            "x": 0,
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.32,
+                  "v": 0,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.44,
+                  "v": -22,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 0.56,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.68,
+                  "v": 0,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.8,
+                  "v": -18,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 0.92,
+                  "v": 0,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "width": 30,
+          "height": 30,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#1f1a2e"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "mdot12",
+          "name": "Dot 3",
+          "parent": "mini1",
+          "start": 0,
+          "end": 2.62,
+          "transform": {
+            "x": 56,
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.44,
+                  "v": 0,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.56,
+                  "v": -22,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 0.6799999999999999,
+                  "v": 0,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.8,
+                  "v": 0,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.92,
+                  "v": -18,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.04,
+                  "v": 0,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "width": 30,
+          "height": 30,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#1f1a2e"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "c0",
+          "name": "Confetti 1",
+          "parent": null,
+          "start": 1.33,
+          "end": 2.5,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 35.3027194002376,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.2,
+                  "v": 367.7366604191417,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 140,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.34,
+                  "v": -450.36430166455443,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.15,
+                  "v": 900,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 76,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2,
+                  "v": -594,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "width": 56,
+          "height": 56,
+          "radius": 6,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffd23f"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "c1",
+          "name": "Confetti 2",
+          "parent": null,
+          "start": 1.33,
+          "end": 2.5,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 49.84973530045975,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.2,
+                  "v": 519.2680760464557,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 140,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.34,
+                  "v": -100.40192172515847,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.15,
+                  "v": 900,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -87,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2,
+                  "v": -257,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "width": 34,
+          "height": 34,
+          "radius": 6,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffd23f"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "c2",
+          "name": "Confetti 3",
+          "parent": null,
+          "start": 1.33,
+          "end": 2.5,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -15.720560141945116,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.2,
+                  "v": -163.7558348119283,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 140,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.34,
+                  "v": -491.38724022314034,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.15,
+                  "v": 900,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -58,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2,
+                  "v": -430,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "width": 38,
+          "height": 17,
+          "radius": 6,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffd23f"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "c3",
+          "name": "Confetti 4",
+          "parent": null,
+          "start": 1.33,
+          "end": 2.5,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -107.83346224473036,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.2,
+                  "v": -1123.2652317159411,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 140,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.34,
+                  "v": 27.568106014611033,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.15,
+                  "v": 900,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -10,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2,
+                  "v": -293,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "width": 33,
+          "height": 15,
+          "radius": 6,
+          "fill": {
+            "kind": "solid",
+            "color": "#f04e2b"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "c4",
+          "name": "Confetti 5",
+          "parent": null,
+          "start": 1.33,
+          "end": 2.5,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 11.010478792845339,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.2,
+                  "v": 114.69248742547228,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 140,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.34,
+                  "v": -271.44305867942774,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.15,
+                  "v": 900,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -85,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2,
+                  "v": 39,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "width": 56,
+          "height": 25,
+          "radius": 6,
+          "fill": {
+            "kind": "solid",
+            "color": "#f04e2b"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "c5",
+          "name": "Confetti 6",
+          "parent": null,
+          "start": 1.33,
+          "end": 2.5,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -28.069159337017336,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.2,
+                  "v": -292.38707642726393,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 140,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.34,
+                  "v": -283.84203811364,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.15,
+                  "v": 900,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -74,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2,
+                  "v": -66,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "width": 37,
+          "height": 16,
+          "radius": 6,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffd23f"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "c6",
+          "name": "Confetti 7",
+          "parent": null,
+          "start": 1.33,
+          "end": 2.5,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -28.03355621953078,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.2,
+                  "v": -292.0162106201123,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 140,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.34,
+                  "v": -404.77859114461205,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.15,
+                  "v": 900,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -76,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2,
+                  "v": -176,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "width": 32,
+          "height": 32,
+          "radius": 6,
+          "fill": {
+            "kind": "solid",
+            "color": "#fffaf0"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "c7",
+          "name": "Confetti 8",
+          "parent": null,
+          "start": 1.33,
+          "end": 2.5,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 46.614646091229794,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.2,
+                  "v": 485.56923011697705,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 140,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.34,
+                  "v": -26.364761390439924,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.15,
+                  "v": 900,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 3,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2,
+                  "v": 70,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "width": 53,
+          "height": 24,
+          "radius": 6,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffd23f"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "c8",
+          "name": "Confetti 9",
+          "parent": null,
+          "start": 1.33,
+          "end": 2.5,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 10.68939367932378,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.2,
+                  "v": 111.34785082628937,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 140,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.34,
+                  "v": -209.32794730684418,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.15,
+                  "v": 900,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 28,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2,
+                  "v": 5,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "width": 32,
+          "height": 32,
+          "radius": 6,
+          "fill": {
+            "kind": "solid",
+            "color": "#f04e2b"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "c9",
+          "name": "Confetti 10",
+          "parent": null,
+          "start": 1.33,
+          "end": 2.5,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 4.150594153000021,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.2,
+                  "v": 43.23535576041689,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 140,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.34,
+                  "v": -290.0717819910651,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.15,
+                  "v": 900,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 20,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2,
+                  "v": -514,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "width": 41,
+          "height": 41,
+          "radius": 6,
+          "fill": {
+            "kind": "solid",
+            "color": "#1fcfae"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "c10",
+          "name": "Confetti 11",
+          "parent": null,
+          "start": 1.33,
+          "end": 2.5,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -62.65529813003608,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.2,
+                  "v": -652.6593555212092,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 140,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.34,
+                  "v": -194.1863292095519,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.15,
+                  "v": 900,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -11,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2,
+                  "v": -52,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "width": 31,
+          "height": 31,
+          "radius": 6,
+          "fill": {
+            "kind": "solid",
+            "color": "#1fcfae"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "c11",
+          "name": "Confetti 12",
+          "parent": null,
+          "start": 1.33,
+          "end": 2.5,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -55.89712523511411,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.2,
+                  "v": -582.2617211991054,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 140,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.34,
+                  "v": -348.0977224928667,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.15,
+                  "v": 900,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -78,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2,
+                  "v": -535,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "width": 49,
+          "height": 49,
+          "radius": 6,
+          "fill": {
+            "kind": "solid",
+            "color": "#1fcfae"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "c12",
+          "name": "Confetti 13",
+          "parent": null,
+          "start": 1.33,
+          "end": 2.5,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 83.31213046822177,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.2,
+                  "v": 867.8346923773101,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 140,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.34,
+                  "v": 7.606472452080965,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.15,
+                  "v": 900,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 76,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2,
+                  "v": 163,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "width": 34,
+          "height": 15,
+          "radius": 6,
+          "fill": {
+            "kind": "solid",
+            "color": "#1fcfae"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "c13",
+          "name": "Confetti 14",
+          "parent": null,
+          "start": 1.33,
+          "end": 2.5,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -100.59307701487235,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.2,
+                  "v": -1047.8445522382535,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 140,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.34,
+                  "v": -184.49775959333147,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.15,
+                  "v": 900,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 54,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2,
+                  "v": -429,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "width": 52,
+          "height": 52,
+          "radius": 6,
+          "fill": {
+            "kind": "solid",
+            "color": "#1fcfae"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "c14",
+          "name": "Confetti 15",
+          "parent": null,
+          "start": 1.33,
+          "end": 2.5,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 38.602074779234584,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.2,
+                  "v": 402.10494561702694,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 140,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.34,
+                  "v": -216.34491230808254,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.15,
+                  "v": 900,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -15,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2,
+                  "v": -411,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "width": 40,
+          "height": 18,
+          "radius": 6,
+          "fill": {
+            "kind": "solid",
+            "color": "#f04e2b"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "c15",
+          "name": "Confetti 16",
+          "parent": null,
+          "start": 1.33,
+          "end": 2.5,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -16.15470172762699,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.2,
+                  "v": -168.27814299611447,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 140,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.34,
+                  "v": -501.432858445795,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.15,
+                  "v": 900,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 32,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2,
+                  "v": -139,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "width": 57,
+          "height": 26,
+          "radius": 6,
+          "fill": {
+            "kind": "solid",
+            "color": "#fffaf0"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "c16",
+          "name": "Confetti 17",
+          "parent": null,
+          "start": 1.33,
+          "end": 2.5,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -43.2523186430458,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.2,
+                  "v": -450.5449858650604,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 140,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.34,
+                  "v": -194.93758384231467,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.15,
+                  "v": 900,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -4,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2,
+                  "v": -332,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "width": 38,
+          "height": 17,
+          "radius": 6,
+          "fill": {
+            "kind": "solid",
+            "color": "#f04e2b"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "c17",
+          "name": "Confetti 18",
+          "parent": null,
+          "start": 1.33,
+          "end": 2.5,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -61.130520978501025,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.2,
+                  "v": -636.7762601927191,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 140,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.34,
+                  "v": -128.45260328772304,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.15,
+                  "v": 900,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 87,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2,
+                  "v": 503,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "width": 54,
+          "height": 24,
+          "radius": 6,
+          "fill": {
+            "kind": "solid",
+            "color": "#1fcfae"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "c18",
+          "name": "Confetti 19",
+          "parent": null,
+          "start": 1.33,
+          "end": 2.5,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 46.87239764718262,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.2,
+                  "v": 488.2541421581524,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 140,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.34,
+                  "v": -285.52681014657514,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.15,
+                  "v": 900,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 86,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2,
+                  "v": -99,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "width": 49,
+          "height": 22,
+          "radius": 6,
+          "fill": {
+            "kind": "solid",
+            "color": "#1fcfae"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "c19",
+          "name": "Confetti 20",
+          "parent": null,
+          "start": 1.33,
+          "end": 2.5,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 68.4322705821514,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.2,
+                  "v": 712.8361518974104,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 140,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.34,
+                  "v": -10.02113826671058,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.15,
+                  "v": 900,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -7,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2,
+                  "v": 675,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "width": 53,
+          "height": 24,
+          "radius": 6,
+          "fill": {
+            "kind": "solid",
+            "color": "#fffaf0"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "c20",
+          "name": "Confetti 21",
+          "parent": null,
+          "start": 1.33,
+          "end": 2.5,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -41.1836048508452,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.2,
+                  "v": -428.9958838629708,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 140,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.34,
+                  "v": -285.2270480824469,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.15,
+                  "v": 900,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 74,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2,
+                  "v": 7,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "width": 48,
+          "height": 21,
+          "radius": 6,
+          "fill": {
+            "kind": "solid",
+            "color": "#1fcfae"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "c21",
+          "name": "Confetti 22",
+          "parent": null,
+          "start": 1.33,
+          "end": 2.5,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 68.17351794834994,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.2,
+                  "v": 710.1408119619784,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 140,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.34,
+                  "v": -234.05314338092222,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.15,
+                  "v": 900,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 42,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2,
+                  "v": -410,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "width": 53,
+          "height": 24,
+          "radius": 6,
+          "fill": {
+            "kind": "solid",
+            "color": "#fffaf0"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "t5",
+          "name": "into",
+          "parent": null,
+          "start": 1.36,
+          "end": 2.62,
+          "transform": {
+            "x": 0,
+            "y": -345,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "scalePunch",
+              "at": 0,
+              "duration": 0.4,
+              "params": {
+                "unit": "char",
+                "overlap": 0.8,
+                "from": 0.2
+              }
+            }
+          ],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "text",
+          "text": "into",
+          "font": "Rubik",
+          "size": 150,
+          "weight": 850,
+          "tracking": -30,
+          "leading": 0.95,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#fffaf0"
+          },
+          "stroke": null
+        },
+        {
+          "id": "win",
+          "name": "Done button",
+          "parent": null,
+          "start": 1.35,
+          "end": 2.62,
+          "transform": {
+            "x": 0,
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 215,
+                  "ease": {
+                    "spring": {
+                      "stiffness": 320,
+                      "damping": 14,
+                      "mass": 1
+                    }
+                  }
+                },
+                {
+                  "t": 0.55,
+                  "v": 70,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 1.32,
+                  "ease": {
+                    "spring": {
+                      "stiffness": 320,
+                      "damping": 14,
+                      "mass": 1
+                    }
+                  }
+                },
+                {
+                  "t": 0.55,
+                  "v": 1,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "scaleY": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 0.16,
+                  "ease": {
+                    "spring": {
+                      "stiffness": 320,
+                      "damping": 14,
+                      "mass": 1
+                    }
+                  }
+                },
+                {
+                  "t": 0.55,
+                  "v": 1,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotation": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 0,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 0.1,
+                  "v": 3,
+                  "ease": {
+                    "spring": {
+                      "stiffness": 150,
+                      "damping": 8,
+                      "mass": 1
+                    }
+                  }
+                },
+                {
+                  "t": 0.8,
+                  "v": 0,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "group"
+        },
+        {
+          "id": "pill",
+          "name": "Button",
+          "parent": "win",
+          "start": 0,
+          "end": 2.62,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "width": 1120,
+          "height": 400,
+          "radius": 200,
+          "fill": {
+            "kind": "solid",
+            "color": "#1fcfae"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "tickbg",
+          "name": "Tick circle",
+          "parent": "win",
+          "start": 0,
+          "end": 2.62,
+          "transform": {
+            "x": -385,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": {
+              "keys": [
+                {
+                  "t": 0.1,
+                  "v": 0,
+                  "ease": {
+                    "spring": {
+                      "stiffness": 320,
+                      "damping": 14,
+                      "mass": 1
+                    }
+                  }
+                },
+                {
+                  "t": 0.5,
+                  "v": 1,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "scaleY": {
+              "keys": [
+                {
+                  "t": 0.1,
+                  "v": 0,
+                  "ease": {
+                    "spring": {
+                      "stiffness": 320,
+                      "damping": 14,
+                      "mass": 1
+                    }
+                  }
+                },
+                {
+                  "t": 0.5,
+                  "v": 1,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "width": 230,
+          "height": 230,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#1f1a2e"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "tick",
+          "name": "Tick",
+          "parent": "win",
+          "start": 0,
+          "end": 2.62,
+          "transform": {
+            "x": -385,
+            "y": 2,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "path",
+          "path": "M0 46 L38 84 L112 0",
+          "width": 112,
+          "height": 84,
+          "radius": 0,
+          "fill": null,
+          "stroke": {
+            "width": 28,
+            "color": "#1fcfae"
+          },
+          "trimStart": 0,
+          "trimEnd": {
+            "keys": [
+              {
+                "t": 0.24,
+                "v": 0,
+                "ease": {
+                  "bezier": [
+                    0.65,
+                    0,
+                    0.35,
+                    1
+                  ]
+                }
+              },
+              {
+                "t": 0.46,
+                "v": 1,
+                "ease": {
+                  "bezier": [
+                    0.65,
+                    0,
+                    0.35,
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "t6",
+          "name": "done.",
+          "parent": "win",
+          "start": 0,
+          "end": 2.62,
+          "transform": {
+            "x": 110,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "scalePunch",
+              "at": 0.03,
+              "duration": 0.5,
+              "params": {
+                "unit": "char",
+                "overlap": 0.75,
+                "from": 0.3
+              }
+            }
+          ],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "text",
+          "text": "done.",
+          "font": "Rubik",
+          "size": 250,
+          "weight": 850,
+          "tracking": -30,
+          "leading": 0.95,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#1f1a2e"
+          },
+          "stroke": null
+        },
+        {
+          "id": "ball3",
+          "name": "Ball",
+          "parent": null,
+          "start": 0,
+          "end": 2.62,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -60,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.92,
+                  "v": -60,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.3,
+                  "v": -60,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.35,
+                  "v": -60,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.33,
+                      0.66,
+                      0.66
+                    ]
+                  }
+                },
+                {
+                  "t": 1.7000000000000002,
+                  "v": 540,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.33,
+                      0.66,
+                      0.66
+                    ]
+                  }
+                },
+                {
+                  "t": 2.04,
+                  "v": 470,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.16,
+                  "v": 450,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.2800000000000002,
+                  "v": 440,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -800,
+                  "ease": "hold"
+                },
+                {
+                  "t": 0.92,
+                  "v": -800,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.3,
+                  "v": -188,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.35,
+                  "v": 120,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.7000000000000002,
+                  "v": -440,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 2.04,
+                  "v": -188,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 2.16,
+                  "v": -240,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 2.2800000000000002,
+                  "v": -188,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2650000000000001,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.3,
+                  "v": 1.32,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.46,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.005,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.04,
+                  "v": 1.32,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 2.2,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.2800000000000002,
+                  "v": 0.72,
+                  "ease": {
+                    "bezier": [
+                      0.5,
+                      0,
+                      0.75,
+                      0.4
+                    ]
+                  }
+                },
+                {
+                  "t": 2.62,
+                  "v": 20.689655172413794,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "scaleY": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2650000000000001,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.3,
+                  "v": 0.68,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.46,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.005,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.04,
+                  "v": 0.68,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 2.2,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.2800000000000002,
+                  "v": 0.72,
+                  "ease": {
+                    "bezier": [
+                      0.5,
+                      0,
+                      0.75,
+                      0.4
+                    ]
+                  }
+                },
+                {
+                  "t": 2.62,
+                  "v": 20.689655172413794,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "width": 116,
+          "height": 116,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffd23f"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "t3",
+          "name": "relay turns",
+          "parent": null,
+          "start": 0,
+          "end": 1.3,
+          "transform": {
+            "x": 0,
+            "y": -345,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "lineReveal",
+              "at": 0,
+              "duration": 0.5,
+              "params": {
+                "unit": "word",
+                "ease": "bouncy",
+                "overlap": 0.7
+              }
+            }
+          ],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "text",
+          "text": "relay turns",
+          "font": "Rubik",
+          "size": 150,
+          "weight": 850,
+          "tracking": -30,
+          "leading": 0.95,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#fffaf0"
+          },
+          "stroke": null
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "name": "Relay",
+      "duration": 2.58,
+      "background": {
+        "kind": "solid",
+        "color": "#ffd23f"
+      },
+      "camera": {
+        "x": 0,
+        "y": 0,
+        "zoom": 1,
+        "rotation": 0,
+        "tiltX": 0,
+        "tiltY": 0
+      },
+      "layers": [
+        {
+          "id": "sun4",
+          "name": "Big circle",
+          "parent": null,
+          "start": 0,
+          "transform": {
+            "x": -520,
+            "y": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -160,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.58,
+                  "v": -230,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "width": 980,
+          "height": 980,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffdb63"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1,
+          "end": 2.58
+        },
+        {
+          "id": "ground4",
+          "name": "Ground",
+          "parent": null,
+          "start": 0,
+          "transform": {
+            "x": 0,
+            "y": 384,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "width": 1920,
+          "height": 344,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffbd1c"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1,
+          "end": 2.58
+        },
+        {
+          "id": "t7",
+          "name": "relay",
+          "parent": null,
+          "start": 0,
+          "transform": {
+            "x": -72,
+            "y": 48,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "physicsDrop",
+              "at": 0,
+              "duration": 1.15,
+              "params": {
+                "gravity": 6200,
+                "floor": 0,
+                "height": 620,
+                "spread": 380,
+                "spin": 300,
+                "bounce": 0.32,
+                "settleShare": 0.34
+              }
+            },
+            {
+              "id": "hop",
+              "move": "wave",
+              "at": 1.62,
+              "duration": 0.6,
+              "params": {
+                "amplitude": 16,
+                "speed": 1.3,
+                "spread": 5
+              }
+            }
+          ],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "text",
+          "text": "relay",
+          "font": "Rubik",
+          "size": 470,
+          "weight": 880,
+          "tracking": -30,
+          "leading": 0.95,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#1f1a2e"
+          },
+          "stroke": null,
+          "end": 2.58
+        },
+        {
+          "id": "ball4",
+          "name": "Ball",
+          "parent": null,
+          "start": 0,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0.72,
+                  "v": -1050,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1,
+                  "v": -560,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.2,
+                  "v": -250,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.36,
+                  "v": 105,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.5,
+                  "v": 330,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.33,
+                      0.66,
+                      0.9
+                    ]
+                  }
+                },
+                {
+                  "t": 1.76,
+                  "v": 590,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.9,
+                  "v": 590,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.02,
+                  "v": 590,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0.72,
+                  "v": -460,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1,
+                  "v": -80,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.2,
+                  "v": -400,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.36,
+                  "v": -88,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.5,
+                  "v": -420,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 1.76,
+                  "v": 160,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0.66,
+                      0.66,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.9,
+                  "v": 94,
+                  "ease": {
+                    "bezier": [
+                      0.33,
+                      0,
+                      0.66,
+                      0.33
+                    ]
+                  }
+                },
+                {
+                  "t": 2.02,
+                  "v": 160,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.965,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1,
+                  "v": 1.32,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.16,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.3250000000000002,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.36,
+                  "v": 1.32,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.52,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.725,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.76,
+                  "v": 1.32,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.92,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.985,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.02,
+                  "v": 1.32,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 2.18,
+                  "v": 1,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "scaleY": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 0.965,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1,
+                  "v": 0.68,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.16,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.3250000000000002,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.36,
+                  "v": 0.68,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.52,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.725,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.76,
+                  "v": 0.68,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.92,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 1.985,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.02,
+                  "v": 0.68,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 2.18,
+                  "v": 1,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "is3D": false,
+          "motionBlur": true,
+          "locked": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "width": 108,
+          "height": 108,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#f04e2b"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1,
+          "end": 2.58
+        }
+      ]
+    }
+  ],
+  "seed": 7
+}

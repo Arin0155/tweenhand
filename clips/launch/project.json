@@ -1,0 +1,6375 @@
+{
+  "version": 2,
+  "name": "Relay launch",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "fonts": {
+    "Manrope": "assets/Manrope-VariableFont_wght.ttf"
+  },
+  "brand": {
+    "colors": [
+      "#14211c",
+      "#f3f0e7",
+      "#ff5a36",
+      "#ffc93c",
+      "#bfe3cd",
+      "#0f3d2e"
+    ],
+    "fonts": [],
+    "logo": null
+  },
+  "scenes": [
+    {
+      "id": "ask",
+      "name": "The request",
+      "camera": {
+        "x": 0,
+        "y": 0,
+        "zoom": {
+          "keys": [
+            {
+              "t": 0,
+              "v": 1,
+              "ease": "linear"
+            },
+            {
+              "t": 4,
+              "v": 1.05,
+              "ease": {
+                "bezier": [
+                  0.65,
+                  0,
+                  0.35,
+                  1
+                ]
+              }
+            }
+          ]
+        },
+        "rotation": 0,
+        "tiltX": 0,
+        "tiltY": 0,
+        "focus": 0,
+        "aperture": 0,
+        "moves": []
+      },
+      "physics": null,
+      "layers": [
+        {
+          "id": "over",
+          "name": "Headline",
+          "parent": null,
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": -640,
+            "y": -170,
+            "z": 0,
+            "anchorX": 0,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "lineReveal",
+              "at": 0.05,
+              "duration": 0.9,
+              "params": {
+                "unit": "word"
+              }
+            }
+          ],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "The call is over.",
+          "font": "Manrope",
+          "size": 168,
+          "weight": 700,
+          "tracking": -35,
+          "leading": 1.1,
+          "align": "left",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#14211c"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "field",
+          "name": "Field",
+          "parent": null,
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": 0,
+            "y": 130,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [
+            {
+              "id": "s",
+              "effect": "shadow",
+              "params": {
+                "blur": 60,
+                "y": 26,
+                "opacity": 0.16
+              }
+            }
+          ],
+          "moves": [
+            {
+              "id": "in",
+              "move": "slide",
+              "at": 0.35,
+              "duration": 0.8,
+              "params": {
+                "distance": 140
+              }
+            }
+          ],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "group"
+        },
+        {
+          "id": "fieldBack",
+          "name": "Field back",
+          "parent": "field",
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 1300,
+          "height": 170,
+          "radius": 85,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "typed",
+          "name": "Typed words",
+          "parent": "field",
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": -560,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "type",
+              "move": "typing",
+              "at": 0.95,
+              "duration": 1.25,
+              "params": {
+                "color": "#ff5a36"
+              }
+            }
+          ],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "Turn it into a plan",
+          "font": "Manrope",
+          "size": 68,
+          "weight": 600,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "left",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#14211c"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "send",
+          "name": "Send button",
+          "parent": "field",
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": 560,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "rule": "nonzero",
+          "width": 122,
+          "height": 122,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#ff5a36"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "arrow",
+          "name": "Send arrow",
+          "parent": "send",
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "path",
+          "path": "M0 22H46M26 0L48 22L26 44",
+          "rule": "nonzero",
+          "width": 48,
+          "height": 44,
+          "radius": 0,
+          "fill": null,
+          "stroke": {
+            "width": 9,
+            "color": "#ffffff"
+          },
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "sparks",
+          "name": "Click sparks",
+          "parent": null,
+          "start": 3.1,
+          "end": 4,
+          "transform": {
+            "x": 560,
+            "y": 130,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": false,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "particles",
+          "width": 90,
+          "height": 90,
+          "mode": "burst",
+          "amount": 16,
+          "life": 0.5,
+          "lifeSpread": 0.3,
+          "speed": 620,
+          "speedSpread": 0.4,
+          "angle": -90,
+          "spread": 360,
+          "gravity": 0,
+          "drag": 5,
+          "drift": 0,
+          "driftTime": 3,
+          "size": 12,
+          "sizeEnd": 0,
+          "sizeSpread": 0.3,
+          "opacityIn": 0.1,
+          "opacityOut": 0.3,
+          "colors": [
+            "#ff5a36",
+            "#ffc93c"
+          ],
+          "shape": "streak",
+          "asset": null,
+          "spin": 0,
+          "warm": false,
+          "from": 0
+        },
+        {
+          "id": "hand",
+          "name": "Cursor",
+          "parent": null,
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": 860,
+            "y": 620,
+            "z": 0,
+            "anchorX": 0,
+            "anchorY": 0,
+            "scaleX": 1.6,
+            "scaleY": 1.6,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [
+            {
+              "id": "s",
+              "effect": "shadow",
+              "params": {
+                "blur": 14,
+                "y": 6,
+                "opacity": 0.3
+              }
+            }
+          ],
+          "moves": [
+            {
+              "id": "go",
+              "move": "cursor",
+              "at": 1.9,
+              "duration": 1.5,
+              "params": {
+                "to": "send",
+                "pointX": 0.55,
+                "pointY": 0.6
+              }
+            }
+          ],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "path",
+          "path": "M0 0V40L11 31L18 47L25 44L18 28H32Z",
+          "rule": "nonzero",
+          "width": 32,
+          "height": 47,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": {
+            "width": 2.5,
+            "color": "#14211c"
+          },
+          "trimStart": 0,
+          "trimEnd": 1
+        }
+      ],
+      "locked": false,
+      "yours": [],
+      "duration": 4,
+      "transition": {
+        "type": "zoomThrough",
+        "duration": 0.7,
+        "ease": {
+          "bezier": [
+            0.65,
+            0,
+            0.35,
+            1
+          ]
+        },
+        "params": {
+          "x": 528,
+          "y": 130,
+          "amount": 9,
+          "blur": 0.5
+        },
+        "pairs": []
+      },
+      "background": {
+        "kind": "solid",
+        "color": "#f3f0e7"
+      }
+    },
+    {
+      "id": "plan",
+      "name": "The plan",
+      "camera": {
+        "x": {
+          "keys": [
+            {
+              "t": 0,
+              "v": -50,
+              "ease": "linear"
+            },
+            {
+              "t": 6,
+              "v": 40,
+              "ease": {
+                "bezier": [
+                  0.65,
+                  0,
+                  0.35,
+                  1
+                ]
+              }
+            }
+          ]
+        },
+        "y": 0,
+        "zoom": {
+          "keys": [
+            {
+              "t": 0,
+              "v": 1.02,
+              "ease": "linear"
+            },
+            {
+              "t": 3.4,
+              "v": 1.1,
+              "ease": {
+                "bezier": [
+                  0.65,
+                  0,
+                  0.35,
+                  1
+                ]
+              }
+            }
+          ]
+        },
+        "rotation": 0,
+        "tiltX": 0,
+        "tiltY": 0,
+        "focus": 0,
+        "aperture": 0,
+        "moves": [
+          {
+            "id": "close",
+            "move": "zoomTo",
+            "at": 3.7,
+            "duration": 1.4,
+            "params": {
+              "to": "saved",
+              "fill": 0.52
+            }
+          }
+        ]
+      },
+      "physics": null,
+      "layers": [
+        {
+          "id": "dust",
+          "name": "Dust",
+          "parent": null,
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 0.35
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "screen",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": false,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "particles",
+          "width": 2000,
+          "height": 1100,
+          "mode": "stream",
+          "amount": 14,
+          "life": 7,
+          "lifeSpread": 0.3,
+          "speed": 14,
+          "speedSpread": 0.4,
+          "angle": -90,
+          "spread": 360,
+          "gravity": 0,
+          "drag": 0,
+          "drift": 0,
+          "driftTime": 3,
+          "size": 6,
+          "sizeEnd": 6,
+          "sizeSpread": 0.3,
+          "opacityIn": 0.4,
+          "opacityOut": 0.4,
+          "colors": [
+            "#ffffff"
+          ],
+          "shape": "dot",
+          "asset": null,
+          "spin": 0,
+          "warm": true,
+          "from": 0
+        },
+        {
+          "id": "window",
+          "name": "Window",
+          "parent": null,
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": 0,
+            "y": 44,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "rotation": 0,
+            "rotateX": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 6,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 6,
+                  "v": 0,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotateY": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": -13,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 6,
+                  "v": -3,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [
+            {
+              "id": "s",
+              "effect": "shadow",
+              "params": {
+                "blur": 110,
+                "y": 60,
+                "opacity": 0.5
+              }
+            }
+          ],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "group"
+        },
+        {
+          "id": "paper",
+          "name": "Window back",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 1480,
+          "height": 840,
+          "radius": 30,
+          "fill": {
+            "kind": "solid",
+            "color": "#fbfaf6"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "side",
+          "name": "Sidebar",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": -635,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 210,
+          "height": 840,
+          "radius": 30,
+          "fill": {
+            "kind": "solid",
+            "color": "#efece2"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "nav0",
+          "name": "Sidebar line 1",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": -700,
+            "y": -290,
+            "z": 0,
+            "anchorX": 0,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 130,
+          "height": 14,
+          "radius": 7,
+          "fill": {
+            "kind": "solid",
+            "color": "#14211c"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "nav1",
+          "name": "Sidebar line 2",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": -700,
+            "y": -236,
+            "z": 0,
+            "anchorX": 0,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 98,
+          "height": 14,
+          "radius": 7,
+          "fill": {
+            "kind": "solid",
+            "color": "#cbc6b6"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "nav2",
+          "name": "Sidebar line 3",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": -700,
+            "y": -182,
+            "z": 0,
+            "anchorX": 0,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 86,
+          "height": 14,
+          "radius": 7,
+          "fill": {
+            "kind": "solid",
+            "color": "#cbc6b6"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "nav3",
+          "name": "Sidebar line 4",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": -700,
+            "y": -128,
+            "z": 0,
+            "anchorX": 0,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 74,
+          "height": 14,
+          "radius": 7,
+          "fill": {
+            "kind": "solid",
+            "color": "#cbc6b6"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "title",
+          "name": "Plan title",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": -480,
+            "y": -330,
+            "z": 0,
+            "anchorX": 0,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "Monday call",
+          "font": "Manrope",
+          "size": 54,
+          "weight": 700,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "left",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#14211c"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "assign",
+          "name": "Assign button",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": 580,
+            "y": -330,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 250,
+          "height": 76,
+          "radius": 38,
+          "fill": {
+            "kind": "solid",
+            "color": "#ff5a36"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "assignText",
+          "name": "Assign text",
+          "parent": "assign",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "Assign all",
+          "font": "Manrope",
+          "size": 32,
+          "weight": 700,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "row0",
+          "name": "Row 1",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": -80,
+            "y": -200,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 800,
+          "height": 96,
+          "radius": 20,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": {
+            "width": 2,
+            "color": "#ebe7da"
+          },
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "box0",
+          "name": "Row 1 box",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": -436,
+            "y": -200,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 34,
+          "height": 34,
+          "radius": 10,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": {
+            "width": 3,
+            "color": "#c9c4b4"
+          },
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "task0",
+          "name": "Row 1 task",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": -396,
+            "y": -200,
+            "z": 0,
+            "anchorX": 0,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "Send pricing to Halden",
+          "font": "Manrope",
+          "size": 32,
+          "weight": 600,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "left",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#14211c"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "due0",
+          "name": "Row 1 due",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": 170,
+            "y": -200,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "Today",
+          "font": "Manrope",
+          "size": 26,
+          "weight": 600,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#5f6b64"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "who0",
+          "name": "Row 1 person",
+          "parent": "window",
+          "start": 1.6800000000000002,
+          "end": 6,
+          "transform": {
+            "x": 266,
+            "y": -200,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "pop",
+              "at": 0,
+              "duration": 0.5,
+              "params": {}
+            }
+          ],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "rule": "nonzero",
+          "width": 60,
+          "height": 60,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#ff5a36"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "init0",
+          "name": "Row 1 initial",
+          "parent": "who0",
+          "start": 1.6800000000000002,
+          "end": 6,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "fade",
+              "at": 0,
+              "duration": 0.25,
+              "params": {}
+            }
+          ],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "M",
+          "font": "Manrope",
+          "size": 28,
+          "weight": 700,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "row1",
+          "name": "Row 2",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": -80,
+            "y": -84,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 800,
+          "height": 96,
+          "radius": 20,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": {
+            "width": 2,
+            "color": "#ebe7da"
+          },
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "box1",
+          "name": "Row 2 box",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": -436,
+            "y": -84,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 34,
+          "height": 34,
+          "radius": 10,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": {
+            "width": 3,
+            "color": "#c9c4b4"
+          },
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "task1",
+          "name": "Row 2 task",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": -396,
+            "y": -84,
+            "z": 0,
+            "anchorX": 0,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "Fix the login loop",
+          "font": "Manrope",
+          "size": 32,
+          "weight": 600,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "left",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#14211c"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "due1",
+          "name": "Row 2 due",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": 170,
+            "y": -84,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "Today",
+          "font": "Manrope",
+          "size": 26,
+          "weight": 600,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#5f6b64"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "who1",
+          "name": "Row 2 person",
+          "parent": "window",
+          "start": 1.7800000000000002,
+          "end": 6,
+          "transform": {
+            "x": 266,
+            "y": -84,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "pop",
+              "at": 0,
+              "duration": 0.5,
+              "params": {}
+            }
+          ],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "rule": "nonzero",
+          "width": 60,
+          "height": 60,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#2f7de1"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "init1",
+          "name": "Row 2 initial",
+          "parent": "who1",
+          "start": 1.7800000000000002,
+          "end": 6,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "fade",
+              "at": 0,
+              "duration": 0.25,
+              "params": {}
+            }
+          ],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "J",
+          "font": "Manrope",
+          "size": 28,
+          "weight": 700,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "row2",
+          "name": "Row 3",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": -80,
+            "y": 32,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 800,
+          "height": 96,
+          "radius": 20,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": {
+            "width": 2,
+            "color": "#ebe7da"
+          },
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "box2",
+          "name": "Row 3 box",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": -436,
+            "y": 32,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 34,
+          "height": 34,
+          "radius": 10,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": {
+            "width": 3,
+            "color": "#c9c4b4"
+          },
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "task2",
+          "name": "Row 3 task",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": -396,
+            "y": 32,
+            "z": 0,
+            "anchorX": 0,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "Book the venue",
+          "font": "Manrope",
+          "size": 32,
+          "weight": 600,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "left",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#14211c"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "due2",
+          "name": "Row 3 due",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": 170,
+            "y": 32,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "Wed",
+          "font": "Manrope",
+          "size": 26,
+          "weight": 600,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#5f6b64"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "who2",
+          "name": "Row 3 person",
+          "parent": "window",
+          "start": 1.8800000000000001,
+          "end": 6,
+          "transform": {
+            "x": 266,
+            "y": 32,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "pop",
+              "at": 0,
+              "duration": 0.5,
+              "params": {}
+            }
+          ],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "rule": "nonzero",
+          "width": 60,
+          "height": 60,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#8a5bd6"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "init2",
+          "name": "Row 3 initial",
+          "parent": "who2",
+          "start": 1.8800000000000001,
+          "end": 6,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "fade",
+              "at": 0,
+              "duration": 0.25,
+              "params": {}
+            }
+          ],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "I",
+          "font": "Manrope",
+          "size": 28,
+          "weight": 700,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "row3",
+          "name": "Row 4",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": -80,
+            "y": 148,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 800,
+          "height": 96,
+          "radius": 20,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": {
+            "width": 2,
+            "color": "#ebe7da"
+          },
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "box3",
+          "name": "Row 4 box",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": -436,
+            "y": 148,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 34,
+          "height": 34,
+          "radius": 10,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": {
+            "width": 3,
+            "color": "#c9c4b4"
+          },
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "task3",
+          "name": "Row 4 task",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": -396,
+            "y": 148,
+            "z": 0,
+            "anchorX": 0,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "Draft the release note",
+          "font": "Manrope",
+          "size": 32,
+          "weight": 600,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "left",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#14211c"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "due3",
+          "name": "Row 4 due",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": 170,
+            "y": 148,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "Thu",
+          "font": "Manrope",
+          "size": 26,
+          "weight": 600,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#5f6b64"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "who3",
+          "name": "Row 4 person",
+          "parent": "window",
+          "start": 1.9800000000000002,
+          "end": 6,
+          "transform": {
+            "x": 266,
+            "y": 148,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "pop",
+              "at": 0,
+              "duration": 0.5,
+              "params": {}
+            }
+          ],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "rule": "nonzero",
+          "width": 60,
+          "height": 60,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#1f9d6b"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "init3",
+          "name": "Row 4 initial",
+          "parent": "who3",
+          "start": 1.9800000000000002,
+          "end": 6,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "fade",
+              "at": 0,
+              "duration": 0.25,
+              "params": {}
+            }
+          ],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "T",
+          "font": "Manrope",
+          "size": 28,
+          "weight": 700,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "row4",
+          "name": "Row 5",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": -80,
+            "y": 264,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 800,
+          "height": 96,
+          "radius": 20,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": {
+            "width": 2,
+            "color": "#ebe7da"
+          },
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "box4",
+          "name": "Row 5 box",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": -436,
+            "y": 264,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 34,
+          "height": 34,
+          "radius": 10,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": {
+            "width": 3,
+            "color": "#c9c4b4"
+          },
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "task4",
+          "name": "Row 5 task",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": -396,
+            "y": 264,
+            "z": 0,
+            "anchorX": 0,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "Call the printer",
+          "font": "Manrope",
+          "size": 32,
+          "weight": 600,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "left",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#14211c"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "due4",
+          "name": "Row 5 due",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": 170,
+            "y": 264,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "Fri",
+          "font": "Manrope",
+          "size": 26,
+          "weight": 600,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#5f6b64"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "who4",
+          "name": "Row 5 person",
+          "parent": "window",
+          "start": 2.08,
+          "end": 6,
+          "transform": {
+            "x": 266,
+            "y": 264,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "pop",
+              "at": 0,
+              "duration": 0.5,
+              "params": {}
+            }
+          ],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "rule": "nonzero",
+          "width": 60,
+          "height": 60,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#d6457f"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "init4",
+          "name": "Row 5 initial",
+          "parent": "who4",
+          "start": 2.08,
+          "end": 6,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "fade",
+              "at": 0,
+              "duration": 0.25,
+              "params": {}
+            }
+          ],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "L",
+          "font": "Manrope",
+          "size": 28,
+          "weight": 700,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "saved",
+          "name": "Hours card",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": 545,
+            "y": -118,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 330,
+          "height": 280,
+          "radius": 26,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffc93c"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "savedNumber",
+          "name": "Hours",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": 545,
+            "y": -148,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "up",
+              "move": "counter",
+              "at": 1.7000000000000002,
+              "duration": 2.6,
+              "params": {
+                "from": 0
+              }
+            }
+          ],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "36.5",
+          "font": "Manrope",
+          "size": 118,
+          "weight": 800,
+          "tracking": -35,
+          "leading": 1.1,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#14211c"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "savedLabel",
+          "name": "Hours label",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": 545,
+            "y": -44,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "hours back",
+          "font": "Manrope",
+          "size": 34,
+          "weight": 600,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#14211c"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "chart",
+          "name": "Chart card",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": 545,
+            "y": 178,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 330,
+          "height": 250,
+          "radius": 26,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": {
+            "width": 2,
+            "color": "#ebe7da"
+          },
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "bar0",
+          "name": "Bar 1",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": 433,
+            "y": 278,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 1,
+            "scaleX": 1,
+            "scaleY": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 0.25,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.7000000000000002,
+                  "v": 0.25,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 2.7,
+                  "v": 1,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 36,
+          "height": 70,
+          "radius": 10,
+          "fill": {
+            "kind": "solid",
+            "color": "#bfe3cd"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "bar1",
+          "name": "Bar 2",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": 489,
+            "y": 278,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 1,
+            "scaleX": 1,
+            "scaleY": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 0.25,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.7900000000000003,
+                  "v": 0.25,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 2.79,
+                  "v": 1,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 36,
+          "height": 104,
+          "radius": 10,
+          "fill": {
+            "kind": "solid",
+            "color": "#bfe3cd"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "bar2",
+          "name": "Bar 3",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": 545,
+            "y": 278,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 1,
+            "scaleX": 1,
+            "scaleY": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 0.25,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.8800000000000001,
+                  "v": 0.25,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 2.8800000000000003,
+                  "v": 1,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 36,
+          "height": 86,
+          "radius": 10,
+          "fill": {
+            "kind": "solid",
+            "color": "#bfe3cd"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "bar3",
+          "name": "Bar 4",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": 601,
+            "y": 278,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 1,
+            "scaleX": 1,
+            "scaleY": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 0.25,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1.9700000000000002,
+                  "v": 0.25,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 2.97,
+                  "v": 1,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 36,
+          "height": 140,
+          "radius": 10,
+          "fill": {
+            "kind": "solid",
+            "color": "#bfe3cd"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "bar4",
+          "name": "Bar 5",
+          "parent": "window",
+          "start": 0,
+          "end": 6,
+          "transform": {
+            "x": 657,
+            "y": 278,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 1,
+            "scaleX": 1,
+            "scaleY": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 0.25,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 2.06,
+                  "v": 0.25,
+                  "ease": {
+                    "bezier": [
+                      0.16,
+                      1,
+                      0.3,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 3.06,
+                  "v": 1,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 36,
+          "height": 180,
+          "radius": 10,
+          "fill": {
+            "kind": "solid",
+            "color": "#ff5a36"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "toast",
+          "name": "Glass note",
+          "parent": null,
+          "start": 1.9500000000000002,
+          "end": 4.05,
+          "transform": {
+            "x": -400,
+            "y": 420,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [
+            {
+              "id": "g",
+              "effect": "glass",
+              "params": {
+                "blur": 22,
+                "bend": 34,
+                "edge": 36,
+                "tint": "#0f3d2eb0",
+                "shine": 0.6
+              }
+            }
+          ],
+          "moves": [
+            {
+              "id": "in",
+              "move": "slide",
+              "at": 0,
+              "duration": 0.55,
+              "params": {
+                "distance": 110
+              }
+            },
+            {
+              "id": "out",
+              "move": "fade",
+              "at": 1.8,
+              "duration": 0.3,
+              "params": {
+                "direction": "out"
+              }
+            }
+          ],
+          "body": null,
+          "is3D": false,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 640,
+          "height": 128,
+          "radius": 40,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "toastText",
+          "name": "Note text",
+          "parent": null,
+          "start": 1.9500000000000002,
+          "end": 4.05,
+          "transform": {
+            "x": -610,
+            "y": 420,
+            "z": 0,
+            "anchorX": 0,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "slide",
+              "at": 0,
+              "duration": 0.55,
+              "params": {
+                "distance": 110
+              }
+            },
+            {
+              "id": "out",
+              "move": "fade",
+              "at": 1.8,
+              "duration": 0.3,
+              "params": {
+                "direction": "out"
+              }
+            }
+          ],
+          "body": null,
+          "is3D": false,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "Five tasks, five owners",
+          "font": "Manrope",
+          "size": 40,
+          "weight": 600,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "left",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "toastDot",
+          "name": "Note dot",
+          "parent": null,
+          "start": 1.9500000000000002,
+          "end": 4.05,
+          "transform": {
+            "x": -660,
+            "y": 420,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "pop",
+              "at": 0.15,
+              "duration": 0.5,
+              "params": {}
+            },
+            {
+              "id": "out",
+              "move": "fade",
+              "at": 1.8,
+              "duration": 0.3,
+              "params": {
+                "direction": "out"
+              }
+            }
+          ],
+          "body": null,
+          "is3D": false,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "rule": "nonzero",
+          "width": 52,
+          "height": 52,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#25c281"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "toastTick",
+          "name": "Note tick",
+          "parent": null,
+          "start": 1.9500000000000002,
+          "end": 4.05,
+          "transform": {
+            "x": -660,
+            "y": 420,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "drawOn",
+              "at": 0.4,
+              "duration": 0.35,
+              "params": {}
+            },
+            {
+              "id": "out",
+              "move": "fade",
+              "at": 1.8,
+              "duration": 0.3,
+              "params": {
+                "direction": "out"
+              }
+            }
+          ],
+          "body": null,
+          "is3D": false,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "path",
+          "path": "M0 14L12 26L34 0",
+          "rule": "nonzero",
+          "width": 34,
+          "height": 26,
+          "radius": 0,
+          "fill": null,
+          "stroke": {
+            "width": 6,
+            "color": "#ffffff"
+          },
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "hand2",
+          "name": "Cursor",
+          "parent": null,
+          "start": 0,
+          "end": 3.7,
+          "transform": {
+            "x": 300,
+            "y": 560,
+            "z": 0,
+            "anchorX": 0,
+            "anchorY": 0,
+            "scaleX": 1.25,
+            "scaleY": 1.25,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [
+            {
+              "id": "s",
+              "effect": "shadow",
+              "params": {
+                "blur": 14,
+                "y": 6,
+                "opacity": 0.3
+              }
+            }
+          ],
+          "moves": [
+            {
+              "id": "go",
+              "move": "cursor",
+              "at": 0.35,
+              "duration": 1.5625,
+              "params": {
+                "to": "assign",
+                "pointX": 0.6,
+                "pointY": 0.6
+              }
+            }
+          ],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "path",
+          "path": "M0 0V40L11 31L18 47L25 44L18 28H32Z",
+          "rule": "nonzero",
+          "width": 32,
+          "height": 47,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": {
+            "width": 2.5,
+            "color": "#14211c"
+          },
+          "trimStart": 0,
+          "trimEnd": 1
+        }
+      ],
+      "locked": false,
+      "yours": [],
+      "duration": 6,
+      "transition": {
+        "type": "matchMove",
+        "duration": 0.8,
+        "ease": {
+          "bezier": [
+            0.65,
+            0,
+            0.35,
+            1
+          ]
+        },
+        "params": {},
+        "pairs": [
+          {
+            "from": "saved",
+            "to": "savedBig"
+          },
+          {
+            "from": "savedNumber",
+            "to": "savedNumberBig"
+          },
+          {
+            "from": "savedLabel",
+            "to": "savedLabelBig"
+          }
+        ]
+      },
+      "background": {
+        "kind": "radial",
+        "from": [
+          0.62,
+          0.3
+        ],
+        "to": [
+          1.1,
+          1.1
+        ],
+        "stops": [
+          {
+            "at": 0,
+            "color": "#1f7a58"
+          },
+          {
+            "at": 1,
+            "color": "#08241b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "team",
+      "name": "The people",
+      "camera": {
+        "x": {
+          "keys": [
+            {
+              "t": 0,
+              "v": 0,
+              "ease": {
+                "bezier": [
+                  0.65,
+                  0,
+                  0.35,
+                  1
+                ]
+              }
+            },
+            {
+              "t": 4,
+              "v": 70,
+              "ease": {
+                "bezier": [
+                  0.65,
+                  0,
+                  0.35,
+                  1
+                ]
+              }
+            }
+          ]
+        },
+        "y": 0,
+        "zoom": 1,
+        "rotation": 0,
+        "tiltX": 0,
+        "tiltY": 0,
+        "focus": {
+          "keys": [
+            {
+              "t": 0,
+              "v": 0,
+              "ease": {
+                "bezier": [
+                  0.65,
+                  0,
+                  0.35,
+                  1
+                ]
+              }
+            },
+            {
+              "t": 0.9,
+              "v": 0,
+              "ease": {
+                "bezier": [
+                  0.65,
+                  0,
+                  0.35,
+                  1
+                ]
+              }
+            },
+            {
+              "t": 1.6,
+              "v": 520,
+              "ease": {
+                "bezier": [
+                  0.65,
+                  0,
+                  0.35,
+                  1
+                ]
+              }
+            }
+          ]
+        },
+        "aperture": 130,
+        "moves": []
+      },
+      "physics": null,
+      "layers": [
+        {
+          "id": "savedBig",
+          "name": "Hours card, large",
+          "parent": null,
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": -470,
+            "y": 10,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 760,
+          "height": 640,
+          "radius": 54,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffc93c"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "savedNumberBig",
+          "name": "Hours, large",
+          "parent": null,
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": -470,
+            "y": -55,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "36.5",
+          "font": "Manrope",
+          "size": 280,
+          "weight": 800,
+          "tracking": -35,
+          "leading": 1.1,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#14211c"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "savedLabelBig",
+          "name": "Hours label, large",
+          "parent": null,
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": -470,
+            "y": 180,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "hours back",
+          "font": "Manrope",
+          "size": 78,
+          "weight": 600,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#14211c"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "stack",
+          "name": "Cards",
+          "parent": null,
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": 560,
+            "y": 10,
+            "z": 520,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 10,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 4,
+                  "v": 4,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [
+            {
+              "id": "s",
+              "effect": "shadow",
+              "params": {
+                "blur": 50,
+                "y": 24,
+                "opacity": 0.2
+              }
+            }
+          ],
+          "moves": [
+            {
+              "id": "spread",
+              "move": "cardStack",
+              "at": 0.5,
+              "duration": 1.2,
+              "params": {
+                "offsetY": -44,
+                "shrink": 0.06,
+                "overlap": 0.7
+              }
+            }
+          ],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "group"
+        },
+        {
+          "id": "card0",
+          "name": "Mara's card",
+          "parent": "stack",
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": 0,
+            "y": -270,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "group"
+        },
+        {
+          "id": "card0Back",
+          "name": "Card back",
+          "parent": "card0",
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 860,
+          "height": 236,
+          "radius": 38,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "card0Face",
+          "name": "Face",
+          "parent": "card0",
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": -326,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "rule": "nonzero",
+          "width": 124,
+          "height": 124,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#ff5a36"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "card0Init",
+          "name": "Initial",
+          "parent": "card0",
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": -326,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "M",
+          "font": "Manrope",
+          "size": 60,
+          "weight": 700,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "card0Name",
+          "name": "Name",
+          "parent": "card0",
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": -230,
+            "y": -34,
+            "z": 0,
+            "anchorX": 0,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "Mara",
+          "font": "Manrope",
+          "size": 64,
+          "weight": 700,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "left",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#14211c"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "card0Task",
+          "name": "Task",
+          "parent": "card0",
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": -230,
+            "y": 42,
+            "z": 0,
+            "anchorX": 0,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "Pricing, today",
+          "font": "Manrope",
+          "size": 42,
+          "weight": 500,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "left",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#5f6b64"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "card0Ok",
+          "name": "Tick back",
+          "parent": "card0",
+          "start": 2,
+          "end": 4,
+          "transform": {
+            "x": 340,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "pop",
+              "at": 0,
+              "duration": 0.45,
+              "params": {}
+            }
+          ],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "rule": "nonzero",
+          "width": 76,
+          "height": 76,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#25c281"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "card0Tick",
+          "name": "Tick",
+          "parent": "card0",
+          "start": 2,
+          "end": 4,
+          "transform": {
+            "x": 340,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "drawOn",
+              "at": 0.12,
+              "duration": 0.3,
+              "params": {}
+            }
+          ],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "path",
+          "path": "M0 14L12 26L34 0",
+          "rule": "nonzero",
+          "width": 34,
+          "height": 26,
+          "radius": 0,
+          "fill": null,
+          "stroke": {
+            "width": 8,
+            "color": "#ffffff"
+          },
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "card1",
+          "name": "Jon's card",
+          "parent": "stack",
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "group"
+        },
+        {
+          "id": "card1Back",
+          "name": "Card back",
+          "parent": "card1",
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 860,
+          "height": 236,
+          "radius": 38,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "card1Face",
+          "name": "Face",
+          "parent": "card1",
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": -326,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "rule": "nonzero",
+          "width": 124,
+          "height": 124,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#2f7de1"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "card1Init",
+          "name": "Initial",
+          "parent": "card1",
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": -326,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "J",
+          "font": "Manrope",
+          "size": 60,
+          "weight": 700,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "card1Name",
+          "name": "Name",
+          "parent": "card1",
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": -230,
+            "y": -34,
+            "z": 0,
+            "anchorX": 0,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "Jon",
+          "font": "Manrope",
+          "size": 64,
+          "weight": 700,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "left",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#14211c"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "card1Task",
+          "name": "Task",
+          "parent": "card1",
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": -230,
+            "y": 42,
+            "z": 0,
+            "anchorX": 0,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "Login, today",
+          "font": "Manrope",
+          "size": 42,
+          "weight": 500,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "left",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#5f6b64"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "card1Ok",
+          "name": "Tick back",
+          "parent": "card1",
+          "start": 2.25,
+          "end": 4,
+          "transform": {
+            "x": 340,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "pop",
+              "at": 0,
+              "duration": 0.45,
+              "params": {}
+            }
+          ],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "rule": "nonzero",
+          "width": 76,
+          "height": 76,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#25c281"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "card1Tick",
+          "name": "Tick",
+          "parent": "card1",
+          "start": 2.25,
+          "end": 4,
+          "transform": {
+            "x": 340,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "drawOn",
+              "at": 0.12,
+              "duration": 0.3,
+              "params": {}
+            }
+          ],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "path",
+          "path": "M0 14L12 26L34 0",
+          "rule": "nonzero",
+          "width": 34,
+          "height": 26,
+          "radius": 0,
+          "fill": null,
+          "stroke": {
+            "width": 8,
+            "color": "#ffffff"
+          },
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "card2",
+          "name": "Ife's card",
+          "parent": "stack",
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": 0,
+            "y": 270,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "group"
+        },
+        {
+          "id": "card2Back",
+          "name": "Card back",
+          "parent": "card2",
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 860,
+          "height": 236,
+          "radius": 38,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "card2Face",
+          "name": "Face",
+          "parent": "card2",
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": -326,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "rule": "nonzero",
+          "width": 124,
+          "height": 124,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#8a5bd6"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "card2Init",
+          "name": "Initial",
+          "parent": "card2",
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": -326,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "I",
+          "font": "Manrope",
+          "size": 60,
+          "weight": 700,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffffff"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "card2Name",
+          "name": "Name",
+          "parent": "card2",
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": -230,
+            "y": -34,
+            "z": 0,
+            "anchorX": 0,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "Ife",
+          "font": "Manrope",
+          "size": 64,
+          "weight": 700,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "left",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#14211c"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "card2Task",
+          "name": "Task",
+          "parent": "card2",
+          "start": 0,
+          "end": 4,
+          "transform": {
+            "x": -230,
+            "y": 42,
+            "z": 0,
+            "anchorX": 0,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "Venue, Wed",
+          "font": "Manrope",
+          "size": 42,
+          "weight": 500,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "left",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#5f6b64"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "card2Ok",
+          "name": "Tick back",
+          "parent": "card2",
+          "start": 2.5,
+          "end": 4,
+          "transform": {
+            "x": 340,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "pop",
+              "at": 0,
+              "duration": 0.45,
+              "params": {}
+            }
+          ],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "rule": "nonzero",
+          "width": 76,
+          "height": 76,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#25c281"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "card2Tick",
+          "name": "Tick",
+          "parent": "card2",
+          "start": 2.5,
+          "end": 4,
+          "transform": {
+            "x": 340,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "drawOn",
+              "at": 0.12,
+              "duration": 0.3,
+              "params": {}
+            }
+          ],
+          "body": null,
+          "is3D": true,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "path",
+          "path": "M0 14L12 26L34 0",
+          "rule": "nonzero",
+          "width": 34,
+          "height": 26,
+          "radius": 0,
+          "fill": null,
+          "stroke": {
+            "width": 8,
+            "color": "#ffffff"
+          },
+          "trimStart": 0,
+          "trimEnd": 1
+        }
+      ],
+      "locked": false,
+      "yours": [],
+      "duration": 4,
+      "transition": null,
+      "background": {
+        "kind": "solid",
+        "color": "#bfe3cd"
+      }
+    },
+    {
+      "id": "done",
+      "name": "Done",
+      "camera": {
+        "x": 0,
+        "y": 0,
+        "zoom": 1,
+        "rotation": 0,
+        "tiltX": 0,
+        "tiltY": 0,
+        "focus": 0,
+        "aperture": 0,
+        "moves": []
+      },
+      "physics": {
+        "at": 0,
+        "duration": 3,
+        "gravityX": 0,
+        "gravityY": 2400,
+        "walls": "none",
+        "floor": null,
+        "left": null,
+        "right": null,
+        "bursts": [
+          {
+            "id": "boom",
+            "at": 1,
+            "x": -120,
+            "y": 240,
+            "force": 900,
+            "radius": 900
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "confetti",
+          "name": "Confetti",
+          "parent": null,
+          "start": 1,
+          "end": 3,
+          "transform": {
+            "x": 0,
+            "y": 260,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": null,
+          "is3D": false,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "particles",
+          "width": 1100,
+          "height": 60,
+          "mode": "burst",
+          "amount": 220,
+          "life": 2,
+          "lifeSpread": 0.3,
+          "speed": 1750,
+          "speedSpread": 0.4,
+          "angle": -90,
+          "spread": 80,
+          "gravity": 1500,
+          "drag": 1.3,
+          "drift": 0,
+          "driftTime": 3,
+          "size": 28,
+          "sizeEnd": 28,
+          "sizeSpread": 0.3,
+          "opacityIn": 0.1,
+          "opacityOut": 0.3,
+          "colors": [
+            "#ffc93c",
+            "#f3f0e7",
+            "#14211c",
+            "#bfe3cd"
+          ],
+          "shape": "confetti",
+          "asset": null,
+          "spin": 420,
+          "warm": false,
+          "from": 0
+        },
+        {
+          "id": "word",
+          "name": "Done",
+          "parent": null,
+          "start": 0,
+          "end": 3,
+          "transform": {
+            "x": 0,
+            "y": 10,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "scalePunch",
+              "at": 0,
+              "duration": 0.55,
+              "params": {
+                "from": 1.35,
+                "unit": "line"
+              }
+            }
+          ],
+          "body": {
+            "type": "loose",
+            "shape": "letters",
+            "bounce": 0.35,
+            "friction": 0.5,
+            "weight": 1,
+            "pushX": 0,
+            "pushY": 0,
+            "spin": 0,
+            "spring": 110,
+            "damping": 6,
+            "attract": 0
+          },
+          "is3D": false,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "Done.",
+          "font": "Manrope",
+          "size": 560,
+          "weight": 800,
+          "tracking": -10,
+          "leading": 1.1,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#f3f0e7"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "ball",
+          "name": "Ball",
+          "parent": null,
+          "start": 0,
+          "end": 3,
+          "transform": {
+            "x": {
+              "keys": [
+                {
+                  "t": 0.55,
+                  "v": -1250,
+                  "ease": "linear"
+                },
+                {
+                  "t": 2.1,
+                  "v": 1500,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "y": {
+              "keys": [
+                {
+                  "t": 0.55,
+                  "v": -620,
+                  "ease": {
+                    "bezier": [
+                      0.5,
+                      0,
+                      1,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 1,
+                  "v": 120,
+                  "ease": {
+                    "bezier": [
+                      0,
+                      0,
+                      0.5,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "t": 2.1,
+                  "v": -520,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [],
+          "body": {
+            "type": "fixed",
+            "shape": "circle",
+            "bounce": 0.3,
+            "friction": 0.5,
+            "weight": 1,
+            "pushX": 0,
+            "pushY": 0,
+            "spin": 0,
+            "spring": 0,
+            "damping": 12,
+            "attract": 0
+          },
+          "is3D": false,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "ellipse",
+          "path": "",
+          "rule": "nonzero",
+          "width": 230,
+          "height": 230,
+          "radius": 0,
+          "fill": {
+            "kind": "solid",
+            "color": "#ffc93c"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        }
+      ],
+      "locked": false,
+      "yours": [],
+      "duration": 3,
+      "transition": {
+        "type": "maskWipe",
+        "duration": 0.8,
+        "ease": {
+          "bezier": [
+            0.65,
+            0,
+            0.35,
+            1
+          ]
+        },
+        "params": {
+          "shape": "path",
+          "path": "M14 0H48A14 14 0 0 1 48 28H38V36H86A14 14 0 0 1 86 64H52A14 14 0 0 1 52 36H62V28H14A14 14 0 0 1 14 0Z"
+        },
+        "pairs": []
+      },
+      "background": {
+        "kind": "solid",
+        "color": "#e4431f"
+      }
+    },
+    {
+      "id": "name",
+      "name": "The name",
+      "camera": {
+        "x": 0,
+        "y": 0,
+        "zoom": 1,
+        "rotation": 0,
+        "tiltX": 0,
+        "tiltY": 0,
+        "focus": 0,
+        "aperture": 0,
+        "moves": []
+      },
+      "physics": null,
+      "layers": [
+        {
+          "id": "lockup",
+          "name": "Logo and name",
+          "parent": null,
+          "start": 0,
+          "end": 3,
+          "transform": {
+            "x": 0,
+            "y": -40,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 3,
+                  "v": 1.05,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "scaleY": {
+              "keys": [
+                {
+                  "t": 0,
+                  "v": 1,
+                  "ease": "linear"
+                },
+                {
+                  "t": 3,
+                  "v": 1.05,
+                  "ease": {
+                    "bezier": [
+                      0.65,
+                      0,
+                      0.35,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [
+            {
+              "id": "shine",
+              "effect": "lightSweep",
+              "params": {
+                "position": {
+                  "keys": [
+                    {
+                      "t": 1.1,
+                      "v": -0.2,
+                      "ease": "linear"
+                    },
+                    {
+                      "t": 1.9,
+                      "v": 1.2,
+                      "ease": {
+                        "bezier": [
+                          0.65,
+                          0,
+                          0.35,
+                          1
+                        ]
+                      }
+                    }
+                  ]
+                },
+                "width": 220,
+                "intensity": 0.55
+              }
+            }
+          ],
+          "moves": [],
+          "body": null,
+          "is3D": false,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "group"
+        },
+        {
+          "id": "one",
+          "name": "Logo, first bar",
+          "parent": "lockup",
+          "start": 0,
+          "end": 3,
+          "transform": {
+            "x": -487,
+            "y": -54,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "slide",
+              "at": 0.25,
+              "duration": 0.7,
+              "params": {
+                "from": "left",
+                "distance": 260
+              }
+            }
+          ],
+          "body": null,
+          "is3D": false,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 186,
+          "height": 84,
+          "radius": 42,
+          "fill": {
+            "kind": "solid",
+            "color": "#f3f0e7"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "two",
+          "name": "Logo, second bar",
+          "parent": "lockup",
+          "start": 0,
+          "end": 3,
+          "transform": {
+            "x": -373,
+            "y": 54,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "slide",
+              "at": 0.35,
+              "duration": 0.7,
+              "params": {
+                "from": "right",
+                "distance": 260
+              }
+            }
+          ],
+          "body": null,
+          "is3D": false,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "shape",
+          "shape": "rect",
+          "path": "",
+          "rule": "nonzero",
+          "width": 186,
+          "height": 84,
+          "radius": 42,
+          "fill": {
+            "kind": "solid",
+            "color": "#ff5a36"
+          },
+          "stroke": null,
+          "trimStart": 0,
+          "trimEnd": 1
+        },
+        {
+          "id": "relay",
+          "name": "Name",
+          "parent": "lockup",
+          "start": 0,
+          "end": 3,
+          "transform": {
+            "x": -210,
+            "y": 0,
+            "z": 0,
+            "anchorX": 0,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "show",
+              "move": "fade",
+              "at": 0.2,
+              "duration": 0.3,
+              "params": {}
+            },
+            {
+              "id": "in",
+              "move": "weightShift",
+              "at": 0.35,
+              "duration": 0.9,
+              "params": {
+                "from": 200
+              }
+            }
+          ],
+          "body": null,
+          "is3D": false,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "Relay",
+          "font": "Manrope",
+          "size": 330,
+          "weight": 800,
+          "tracking": -35,
+          "leading": 1.1,
+          "align": "left",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#f3f0e7"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        },
+        {
+          "id": "line",
+          "name": "Line",
+          "parent": null,
+          "start": 0,
+          "end": 3,
+          "transform": {
+            "x": 0,
+            "y": 210,
+            "z": 0,
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0,
+            "rotateX": 0,
+            "rotateY": 0,
+            "opacity": 1
+          },
+          "masks": [],
+          "matte": null,
+          "blend": "normal",
+          "effects": [],
+          "moves": [
+            {
+              "id": "in",
+              "move": "wordCascade",
+              "at": 0.75,
+              "duration": 0.8,
+              "params": {}
+            }
+          ],
+          "body": null,
+          "is3D": false,
+          "motionBlur": true,
+          "hidden": false,
+          "locked": false,
+          "yours": [],
+          "behind": false,
+          "type": "text",
+          "text": "Meetings end. Work starts.",
+          "font": "Manrope",
+          "size": 62,
+          "weight": 600,
+          "tracking": -5,
+          "leading": 1.1,
+          "align": "center",
+          "width": null,
+          "fill": {
+            "kind": "solid",
+            "color": "#bfe3cd"
+          },
+          "stroke": null,
+          "along": null,
+          "letters": []
+        }
+      ],
+      "locked": false,
+      "yours": [],
+      "duration": 3,
+      "transition": null,
+      "background": {
+        "kind": "radial",
+        "from": [
+          0.5,
+          0.45
+        ],
+        "to": [
+          1.05,
+          1.05
+        ],
+        "stops": [
+          {
+            "at": 0,
+            "color": "#1d5140"
+          },
+          {
+            "at": 1,
+            "color": "#08201a"
+          }
+        ]
+      }
+    }
+  ],
+  "overlay": {
+    "id": "overlay",
+    "name": "",
+    "camera": {
+      "x": 0,
+      "y": 0,
+      "zoom": 1,
+      "rotation": 0,
+      "tiltX": 0,
+      "tiltY": 0,
+      "focus": 0,
+      "aperture": 0,
+      "moves": []
+    },
+    "physics": null,
+    "layers": [
+      {
+        "id": "svg",
+        "name": "Relay logo",
+        "parent": null,
+        "start": 0,
+        "end": 16.7,
+        "transform": {
+          "x": -850,
+          "y": -470,
+          "z": 0,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "scaleX": 0.62,
+          "scaleY": 0.62,
+          "rotation": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "opacity": {
+            "keys": [
+              {
+                "t": 7.6,
+                "v": 1,
+                "ease": {
+                  "bezier": [
+                    0.65,
+                    0,
+                    0.35,
+                    1
+                  ]
+                }
+              },
+              {
+                "t": 7.9,
+                "v": 0,
+                "ease": "hold"
+              },
+              {
+                "t": 10.2,
+                "v": 0,
+                "ease": {
+                  "bezier": [
+                    0.65,
+                    0,
+                    0.35,
+                    1
+                  ]
+                }
+              },
+              {
+                "t": 10.5,
+                "v": 1,
+                "ease": {
+                  "bezier": [
+                    0.65,
+                    0,
+                    0.35,
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "masks": [],
+        "matte": null,
+        "blend": "normal",
+        "effects": [],
+        "moves": [],
+        "body": null,
+        "is3D": false,
+        "motionBlur": true,
+        "hidden": false,
+        "locked": false,
+        "yours": [],
+        "behind": false,
+        "type": "group"
+      },
+      {
+        "id": "svg-shape",
+        "name": "first",
+        "parent": "svg",
+        "start": 0,
+        "end": 20,
+        "transform": {
+          "x": -19,
+          "y": -18,
+          "z": 0,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "opacity": 1
+        },
+        "masks": [],
+        "matte": null,
+        "blend": "normal",
+        "effects": [],
+        "moves": [],
+        "body": null,
+        "is3D": false,
+        "motionBlur": true,
+        "hidden": false,
+        "locked": false,
+        "yours": [],
+        "behind": false,
+        "type": "shape",
+        "shape": "path",
+        "path": "M14 0L48 0Q48.343678 0 48.686947 0.016863609Q49.030212 0.033727217 49.372238 0.067413814Q49.714264 0.1011004 50.054222 0.15152882Q50.39418 0.20195724 50.731258 0.26900601Q51.068336 0.33605477 51.401718 0.41956234Q51.7351 0.50306994 52.063984 0.60283518Q52.39286 0.70260042 52.71645 0.81838292Q53.040039 0.93416548 53.357559 1.0656863Q53.675079 1.1972072 53.985764 1.3441496Q54.296452 1.491092 54.599552 1.653102Q54.902649 1.8151119 55.197433 1.9917991Q55.492218 2.1684861 55.777981 2.3594251Q56.06374 2.5503638 56.339787 2.7550943Q56.615837 2.9598246 56.881504 3.1778536Q57.147171 3.3958821 57.401825 3.6266842Q57.656471 3.8574858 57.89949 4.1005049Q58.142509 4.343524 58.37331 4.5981741Q58.604115 4.8528252 58.822144 5.118494Q59.040173 5.3841629 59.244904 5.6602097Q59.449631 5.9362564 59.640572 6.2220163Q59.831509 6.5077763 60.008194 6.8025613Q60.184883 7.0973458 60.346897 7.4004455Q60.508904 7.7035446 60.655842 8.0142279Q60.802788 8.3249111 60.934307 8.6424313Q61.065826 8.9599514 61.18161 9.2835417Q61.297394 9.607132 61.397163 9.9360142Q61.496925 10.264896 61.580433 10.598277Q61.66394 10.931658 61.730988 11.268735Q61.798035 11.605812 61.848465 11.945773Q61.898895 12.285734 61.932587 12.62776Q61.96627 12.969786 61.983131 13.313053Q62 13.65632 62 14L62 14Q62 14.34368 61.983139 14.686948Q61.96627 15.030214 61.932587 15.37224Q61.898895 15.714266 61.848469 16.054226Q61.798042 16.394188 61.730991 16.731264Q61.663944 17.06834 61.580437 17.401724Q61.496933 17.735104 61.397167 18.063988Q61.297401 18.392868 61.181618 18.716459Q61.065834 19.040051 60.934315 19.357569Q60.802795 19.675089 60.655853 19.985773Q60.508911 20.296455 60.346901 20.599556Q60.184891 20.902655 60.008202 21.197439Q59.831512 21.492222 59.640575 21.777983Q59.449638 22.063742 59.244911 22.339788Q59.040176 22.615837 58.822151 22.881506Q58.604122 23.147175 58.373322 23.401825Q58.142517 23.656475 57.899498 23.899494Q57.656479 24.142513 57.401829 24.373316Q57.147179 24.604118 56.881508 24.822147Q56.615841 25.040174 56.339794 25.244904Q56.063744 25.449635 55.777985 25.640574Q55.492226 25.831512 55.197441 26.008202Q54.902657 26.184887 54.599556 26.346899Q54.296455 26.508909 53.985771 26.655851Q53.675087 26.802795 53.357567 26.934315Q53.040047 27.065836 52.716461 27.181618Q52.392868 27.297401 52.063988 27.397165Q51.735104 27.496929 51.401726 27.580437Q51.06834 27.663944 50.731262 27.730993Q50.394188 27.798042 50.054226 27.848469Q49.714264 27.898899 49.372242 27.932587Q49.030212 27.966272 48.686951 27.983135Q48.343681 28 48 28L14 28Q13.65632 28 13.313053 27.983135Q12.969787 27.966272 12.627761 27.932587Q12.285734 27.898899 11.945773 27.848471Q11.605812 27.798042 11.268735 27.730993Q10.931658 27.663944 10.598277 27.580437Q10.264896 27.496931 9.9360151 27.397167Q9.6071329 27.297401 9.2835426 27.181618Q8.9599524 27.065836 8.6424332 26.934315Q8.324913 26.802795 8.0142298 26.655853Q7.703546 26.508907 7.4004469 26.346897Q7.0973473 26.184887 6.8025622 26.008198Q6.5077772 25.831512 6.2220173 25.640574Q5.9362574 25.449635 5.6602106 25.244905Q5.3841639 25.040173 5.118495 24.822145Q4.8528261 24.604116 4.598175 24.373314Q4.3435245 24.142513 4.1005054 23.899494Q3.8574862 23.656475 3.6266847 23.401825Q3.3958826 23.147175 3.1778541 22.881506Q2.959825 22.615835 2.7550948 22.339787Q2.5503643 22.06374 2.3594255 21.777981Q2.1684866 21.492222 1.9917996 21.197437Q1.8151124 20.902653 1.6531025 20.599554Q1.4910924 20.296455 1.3441501 19.985771Q1.1972077 19.675087 1.0656867 19.357567Q0.93416578 19.040047 0.81838328 18.716457Q0.70260072 18.392868 0.60283542 18.063986Q0.50307012 17.735104 0.41956252 17.401722Q0.33605489 17.06834 0.2690061 16.731262Q0.20195732 16.394186 0.15152887 16.054226Q0.10110044 15.714266 0.067413837 15.37224Q0.033727229 15.030214 0.016863614 14.686947Q0 14.34368 0 14L0 14Q0 13.65632 0.016863614 13.313053Q0.033727229 12.969787 0.067413837 12.627761Q0.10110044 12.285734 0.15152887 11.945773Q0.20195732 11.605812 0.2690061 11.268735Q0.33605489 10.931658 0.41956252 10.598277Q0.50307012 10.264896 0.60283542 9.9360151Q0.70260072 9.6071329 0.81838322 9.2835426Q0.93416578 8.9599524 1.0656867 8.6424332Q1.1972077 8.324913 1.3441501 8.0142298Q1.4910924 7.703546 1.6531025 7.4004469Q1.8151124 7.0973473 1.9917996 6.8025622Q2.1684866 6.5077772 2.3594255 6.2220173Q2.5503643 5.9362574 2.7550945 5.6602106Q2.959825 5.3841639 3.1778541 5.118495Q3.3958826 4.8528261 3.6266847 4.598175Q3.8574862 4.3435245 4.1005054 4.1005054Q4.3435245 3.8574862 4.598175 3.6266847Q4.8528261 3.3958826 5.118495 3.1778541Q5.3841639 2.959825 5.6602106 2.7550948Q5.9362574 2.5503643 6.2220173 2.3594255Q6.5077772 2.1684866 6.8025618 1.9917996Q7.0973473 1.8151124 7.4004469 1.6531025Q7.703546 1.4910924 8.0142298 1.3441501Q8.324913 1.1972077 8.6424332 1.0656867Q8.9599524 0.93416578 9.2835426 0.81838328Q9.6071339 0.70260072 9.9360161 0.60283542Q10.264896 0.50307012 10.598278 0.41956252Q10.931658 0.33605489 11.268736 0.2690061Q11.605812 0.20195732 11.945774 0.15152887Q12.285735 0.10110044 12.627762 0.067413837Q12.969788 0.033727229 13.313053 0.016863614Q13.65632 0 14 0Z",
+        "rule": "nonzero",
+        "width": 62,
+        "height": 28,
+        "radius": 0,
+        "fill": {
+          "kind": "solid",
+          "color": {
+            "keys": [
+              {
+                "t": 0,
+                "v": "#14211c",
+                "ease": "hold"
+              },
+              {
+                "t": 4,
+                "v": "#f3f0e7",
+                "ease": "hold"
+              },
+              {
+                "t": 10,
+                "v": "#14211c",
+                "ease": "hold"
+              },
+              {
+                "t": 14,
+                "v": "#f3f0e7",
+                "ease": {
+                  "bezier": [
+                    0.65,
+                    0,
+                    0.35,
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "stroke": null,
+        "trimStart": 0,
+        "trimEnd": 1
+      },
+      {
+        "id": "svg-shape-2",
+        "name": "second",
+        "parent": "svg",
+        "start": 0,
+        "end": 20,
+        "transform": {
+          "x": 19,
+          "y": 18,
+          "z": 0,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "opacity": 1
+        },
+        "masks": [],
+        "matte": null,
+        "blend": "normal",
+        "effects": [],
+        "moves": [],
+        "body": null,
+        "is3D": false,
+        "motionBlur": true,
+        "hidden": false,
+        "locked": false,
+        "yours": [],
+        "behind": false,
+        "type": "shape",
+        "shape": "path",
+        "path": "M14 0L48 0Q48.343678 0 48.686947 0.016863609Q49.030212 0.033727217 49.372238 0.067413814Q49.714264 0.1011004 50.054222 0.15152882Q50.39418 0.20195724 50.731258 0.26900601Q51.068336 0.33605477 51.401718 0.41956234Q51.7351 0.50306994 52.063984 0.60283518Q52.39286 0.70260042 52.71645 0.81838292Q53.040039 0.93416548 53.357559 1.0656863Q53.675079 1.1972072 53.985764 1.3441496Q54.296452 1.491092 54.599552 1.653102Q54.902649 1.8151119 55.197433 1.9917991Q55.492218 2.1684861 55.777981 2.3594251Q56.06374 2.5503638 56.339787 2.7550943Q56.615837 2.9598246 56.881504 3.1778536Q57.147171 3.3958821 57.401825 3.6266842Q57.656471 3.8574858 57.89949 4.1005049Q58.142509 4.343524 58.37331 4.5981741Q58.604115 4.8528252 58.822144 5.118494Q59.040173 5.3841629 59.244904 5.6602097Q59.449631 5.9362564 59.640572 6.2220163Q59.831509 6.5077763 60.008194 6.8025613Q60.184883 7.0973458 60.346897 7.4004455Q60.508904 7.7035446 60.655842 8.0142279Q60.802788 8.3249111 60.934307 8.6424313Q61.065826 8.9599514 61.18161 9.2835417Q61.297394 9.607132 61.397163 9.9360142Q61.496925 10.264896 61.580433 10.598277Q61.66394 10.931658 61.730988 11.268735Q61.798035 11.605812 61.848465 11.945773Q61.898895 12.285734 61.932587 12.62776Q61.96627 12.969786 61.983131 13.313053Q62 13.65632 62 14L62 14Q62 14.34368 61.983135 14.686948Q61.96627 15.030214 61.932587 15.37224Q61.898895 15.714266 61.848465 16.054226Q61.798035 16.394186 61.730988 16.731262Q61.66394 17.06834 61.580433 17.401722Q61.496922 17.735104 61.397156 18.063986Q61.297394 18.392868 61.18161 18.716457Q61.065826 19.040047 60.934303 19.357567Q60.80278 19.675087 60.655842 19.985771Q60.5089 20.296455 60.346893 20.599554Q60.184883 20.902653 60.008198 21.197437Q59.831509 21.492222 59.640572 21.777981Q59.449631 22.06374 59.244904 22.339787Q59.040176 22.615835 58.822147 22.881506Q58.604118 23.147175 58.373314 23.401825Q58.142509 23.656475 57.89949 23.899494Q57.656471 24.142513 57.401821 24.373316Q57.147171 24.604116 56.881504 24.822145Q56.615837 25.040173 56.339787 25.244902Q56.063736 25.449633 55.777977 25.640572Q55.492218 25.831511 55.197433 26.008198Q54.902649 26.184887 54.599552 26.346897Q54.296452 26.508907 53.985764 26.655849Q53.675083 26.802792 53.357563 26.934311Q53.040047 27.065832 52.716454 27.181616Q52.392864 27.297398 52.063984 27.397165Q51.7351 27.496929 51.401718 27.580437Q51.068336 27.663942 50.731258 27.730991Q50.39418 27.798038 50.054222 27.848469Q49.714264 27.898899 49.372238 27.932587Q49.030212 27.966272 48.686943 27.983135Q48.343678 28 48 28L14 28Q13.65632 28 13.313053 27.983135Q12.969787 27.96627 12.627761 27.932585Q12.285734 27.898897 11.945773 27.848469Q11.605812 27.798038 11.268735 27.730991Q10.931658 27.66394 10.598277 27.580435Q10.264896 27.496927 9.9360142 27.397163Q9.607132 27.297398 9.2835417 27.181612Q8.9599514 27.06583 8.6424313 26.934309Q8.3249111 26.802788 8.0142288 26.655846Q7.7035446 26.508904 7.4004459 26.346895Q7.0973463 26.184885 6.8025608 26.008198Q6.5077763 25.831511 6.2220163 25.640572Q5.9362564 25.449633 5.6602097 25.244904Q5.3841629 25.040173 5.118494 24.822145Q4.8528252 24.604116 4.5981741 24.373314Q4.343524 24.142513 4.1005049 23.899494Q3.8574858 23.656475 3.626684 23.401825Q3.3958821 23.147175 3.1778536 22.881506Q2.9598248 22.615835 2.7550945 22.339787Q2.550364 22.06374 2.3594253 21.777981Q2.1684864 21.492222 1.9917994 21.197437Q1.8151121 20.902653 1.6531022 20.599554Q1.4910921 20.296455 1.3441497 19.985771Q1.1972072 19.675087 1.0656863 19.357567Q0.93416548 19.040047 0.81838298 18.716457Q0.70260042 18.392868 0.60283518 18.063986Q0.50306994 17.735104 0.41956237 17.401722Q0.33605477 17.06834 0.26900601 16.731262Q0.20195724 16.394186 0.15152884 16.054226Q0.1011004 15.714266 0.067413814 15.37224Q0.033727217 15.030214 0.016863609 14.686947Q0 14.34368 0 14L0 14Q0 13.65632 0.016863614 13.313053Q0.033727229 12.969787 0.067413837 12.627761Q0.10110044 12.285734 0.15152887 11.945773Q0.20195732 11.605812 0.2690061 11.268735Q0.33605489 10.931658 0.41956252 10.598277Q0.50307012 10.264896 0.60283542 9.9360151Q0.70260072 9.6071329 0.81838322 9.2835426Q0.93416578 8.9599524 1.0656867 8.6424332Q1.1972077 8.324913 1.3441501 8.0142298Q1.4910924 7.703546 1.6531025 7.4004469Q1.8151124 7.0973473 1.9917996 6.8025622Q2.1684866 6.5077772 2.3594255 6.2220173Q2.5503643 5.9362574 2.7550945 5.6602106Q2.959825 5.3841639 3.1778541 5.118495Q3.3958826 4.8528261 3.6266847 4.598175Q3.8574862 4.3435245 4.1005054 4.1005054Q4.3435245 3.8574862 4.598175 3.6266847Q4.8528261 3.3958826 5.118495 3.1778541Q5.3841639 2.959825 5.6602106 2.7550948Q5.9362574 2.5503643 6.2220173 2.3594255Q6.5077772 2.1684866 6.8025618 1.9917996Q7.0973473 1.8151124 7.4004469 1.6531025Q7.703546 1.4910924 8.0142298 1.3441501Q8.324913 1.1972077 8.6424332 1.0656867Q8.9599524 0.93416578 9.2835426 0.81838328Q9.6071339 0.70260072 9.9360161 0.60283542Q10.264896 0.50307012 10.598278 0.41956252Q10.931658 0.33605489 11.268736 0.2690061Q11.605812 0.20195732 11.945774 0.15152887Q12.285735 0.10110044 12.627762 0.067413837Q12.969788 0.033727229 13.313053 0.016863614Q13.65632 0 14 0Z",
+        "rule": "nonzero",
+        "width": 62,
+        "height": 28,
+        "radius": 0,
+        "fill": {
+          "kind": "solid",
+          "color": {
+            "keys": [
+              {
+                "t": 0,
+                "v": "#ff5a36",
+                "ease": "hold"
+              },
+              {
+                "t": 14,
+                "v": "#ffc93c",
+                "ease": {
+                  "bezier": [
+                    0.65,
+                    0,
+                    0.35,
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "stroke": null,
+        "trimStart": 0,
+        "trimEnd": 1
+      },
+      {
+        "id": "mark",
+        "name": "Wordmark",
+        "parent": null,
+        "start": 0,
+        "end": 16.7,
+        "transform": {
+          "x": -806,
+          "y": -470,
+          "z": 0,
+          "anchorX": 0,
+          "anchorY": 0.5,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "opacity": {
+            "keys": [
+              {
+                "t": 7.6,
+                "v": 1,
+                "ease": {
+                  "bezier": [
+                    0.65,
+                    0,
+                    0.35,
+                    1
+                  ]
+                }
+              },
+              {
+                "t": 7.9,
+                "v": 0,
+                "ease": "hold"
+              },
+              {
+                "t": 10.2,
+                "v": 0,
+                "ease": {
+                  "bezier": [
+                    0.65,
+                    0,
+                    0.35,
+                    1
+                  ]
+                }
+              },
+              {
+                "t": 10.5,
+                "v": 1,
+                "ease": {
+                  "bezier": [
+                    0.65,
+                    0,
+                    0.35,
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "masks": [],
+        "matte": null,
+        "blend": "normal",
+        "effects": [],
+        "moves": [],
+        "body": null,
+        "is3D": false,
+        "motionBlur": true,
+        "hidden": false,
+        "locked": false,
+        "yours": [],
+        "behind": false,
+        "type": "text",
+        "text": "Relay",
+        "font": "Manrope",
+        "size": 44,
+        "weight": 800,
+        "tracking": -10,
+        "leading": 1.1,
+        "align": "left",
+        "width": null,
+        "fill": {
+          "kind": "solid",
+          "color": {
+            "keys": [
+              {
+                "t": 0,
+                "v": "#14211c",
+                "ease": "hold"
+              },
+              {
+                "t": 4,
+                "v": "#f3f0e7",
+                "ease": "hold"
+              },
+              {
+                "t": 10,
+                "v": "#14211c",
+                "ease": "hold"
+              },
+              {
+                "t": 14,
+                "v": "#f3f0e7",
+                "ease": {
+                  "bezier": [
+                    0.65,
+                    0,
+                    0.35,
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "stroke": null,
+        "along": null,
+        "letters": []
+      },
+      {
+        "id": "look",
+        "name": "Grain over everything",
+        "parent": null,
+        "start": 0,
+        "end": 20,
+        "transform": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "opacity": 1
+        },
+        "masks": [],
+        "matte": null,
+        "blend": "normal",
+        "effects": [
+          {
+            "id": "g",
+            "effect": "grain",
+            "params": {
+              "amount": 0.045
+            }
+          }
+        ],
+        "moves": [],
+        "body": null,
+        "is3D": false,
+        "motionBlur": true,
+        "hidden": false,
+        "locked": false,
+        "yours": [],
+        "behind": false,
+        "type": "adjustment"
+      }
+    ],
+    "locked": false,
+    "yours": [],
+    "duration": 20,
+    "transition": null,
+    "background": null
+  },
+  "audio": {
+    "music": {
+      "id": "music",
+      "name": "Beat",
+      "asset": "assets/music.wav",
+      "at": 0,
+      "from": 0,
+      "duration": null,
+      "volume": 0.6,
+      "fadeIn": 0,
+      "fadeOut": 1.2
+    },
+    "sounds": [
+      {
+        "id": "click1",
+        "name": "Click",
+        "asset": "assets/click.wav",
+        "at": 3.1,
+        "from": 0,
+        "duration": null,
+        "volume": 0.9,
+        "fadeIn": 0,
+        "fadeOut": 0
+      },
+      {
+        "id": "whoosh1",
+        "name": "Whoosh",
+        "asset": "assets/whoosh.wav",
+        "at": 3.6,
+        "from": 0,
+        "duration": null,
+        "volume": 0.7,
+        "fadeIn": 0,
+        "fadeOut": 0
+      },
+      {
+        "id": "click2",
+        "name": "Click 2",
+        "asset": "assets/click.wav",
+        "at": 5.6,
+        "from": 0,
+        "duration": null,
+        "volume": 0.8,
+        "fadeIn": 0,
+        "fadeOut": 0
+      },
+      {
+        "id": "pop0",
+        "name": "Tick 1",
+        "asset": "assets/pop.wav",
+        "at": 12,
+        "from": 0,
+        "duration": null,
+        "volume": 0.5,
+        "fadeIn": 0,
+        "fadeOut": 0
+      },
+      {
+        "id": "pop1",
+        "name": "Tick 2",
+        "asset": "assets/pop.wav",
+        "at": 12.25,
+        "from": 0,
+        "duration": null,
+        "volume": 0.5,
+        "fadeIn": 0,
+        "fadeOut": 0
+      },
+      {
+        "id": "pop2",
+        "name": "Tick 3",
+        "asset": "assets/pop.wav",
+        "at": 12.5,
+        "from": 0,
+        "duration": null,
+        "volume": 0.5,
+        "fadeIn": 0,
+        "fadeOut": 0
+      },
+      {
+        "id": "hit",
+        "name": "Hit",
+        "asset": "assets/hit.wav",
+        "at": 15,
+        "from": 0,
+        "duration": null,
+        "volume": 1,
+        "fadeIn": 0,
+        "fadeOut": 0
+      },
+      {
+        "id": "whoosh2",
+        "name": "Whoosh 2",
+        "asset": "assets/whoosh.wav",
+        "at": 16.6,
+        "from": 0,
+        "duration": null,
+        "volume": 0.6,
+        "fadeIn": 0,
+        "fadeOut": 0
+      }
+    ]
+  },
+  "markers": [
+    {
+      "id": "in",
+      "t": 4,
+      "name": "In"
+    },
+    {
+      "id": "drop",
+      "t": 15,
+      "name": "Drop"
+    },
+    {
+      "id": "nameAt",
+      "t": 17,
+      "name": "Name"
+    }
+  ],
+  "seed": 1
+}

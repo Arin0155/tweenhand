@@ -1,0 +1,7 @@
+node_modules
+*.mp4
+clips/**/history
+.superpowers
+.DS_Store
+dist
+history.bundle*

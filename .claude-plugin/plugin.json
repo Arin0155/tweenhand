@@ -1,0 +1,10 @@
+{
+  "name": "tweenhand",
+  "description": "A Mac app for motion graphics that you edit by hand and Claude edits through tools",
+  "author": { "name": "Arindam Dasgupta" },
+  "license": "MIT",
+  "skills": "./skill/",
+  "mcpServers": {
+    "tweenhand": { "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/start.mjs"] }
+  }
+}

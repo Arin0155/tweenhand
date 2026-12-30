@@ -1,0 +1,8 @@
+uniform shader image; uniform float2 size; uniform float amount; uniform float bands; uniform float seed;
+float random(float2 p) { float3 q = fract(p.xyx * float3(.1031, .1030, .0973)); q += dot(q, q.yzx + 33.33); return fract((q.x + q.y) * q.z); }
+half4 main(float2 p) {
+  float h = size.y / bands;
+  float b = floor((p.y + h * 0.35) / h);
+  float push = (random(float2(b, seed)) * 2.0 - 1.0) * amount;
+  return image.eval(float2(p.x - push, p.y));
+}

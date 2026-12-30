@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="300" height="300">
+  <path fill-rule="evenodd" fill="#2b6fff" d="M100 10a90 90 0 1 0 0 180a90 90 0 1 0 0-180zM100 50a50 50 0 1 1 0 100a50 50 0 1 1 0-100z"/>
+  <g fill="none" stroke="tomato" stroke-width="8"><path d="M100 70V130"/><rect x="60" y="60" width="80" height="80" stroke="#111" stroke-width="4"/></g>
+  <polygon points="100,84 114,112 86,112" fill="gold" opacity=".7"/>
+</svg>

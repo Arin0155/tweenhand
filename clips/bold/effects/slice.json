@@ -1,0 +1,32 @@
+{
+  "name": "Slice",
+  "description": "Cuts the picture into bands and pushes them sideways. For hits: animate amount to 0.",
+  "tags": [],
+  "params": [
+    {
+      "name": "amount",
+      "label": "Push (px)",
+      "type": "number",
+      "default": 200,
+      "min": 0,
+      "max": 2000
+    },
+    {
+      "name": "bands",
+      "label": "Bands",
+      "type": "number",
+      "default": 9,
+      "min": 2,
+      "max": 60
+    },
+    {
+      "name": "seed",
+      "label": "Pattern",
+      "type": "number",
+      "default": 1,
+      "min": 0,
+      "max": 100
+    }
+  ],
+  "reach": 360
+}
