@@ -6,7 +6,7 @@ It makes kinetic type, product videos, animated logos, titles and GIFs, with a 3
 
 ## What you need
 - A Mac. It is tested on Apple silicon with macOS 27 only.
-- [Claude Code](https://code.claude.com)
+- [Claude Code](https://code.claude.com) and git (macOS offers to install git the first time you type `git`)
 - [Node](https://nodejs.org) 26 or newer (`node -v` shows yours)
 - ffmpeg: `brew install ffmpeg`
 
